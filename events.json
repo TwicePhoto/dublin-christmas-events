@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-19",
+ "updated": "2026-11-23",
  "home": {
   "label": "D6W ED98",
   "lat": 53.30608,
@@ -201,6 +201,31 @@
    "transit": {
     "minutes": 25,
     "routes": "82"
+   }
+  },
+  {
+   "id": "2026-11-26-nch-brooksfilmscreeningitsaw",
+   "added": "2026-11-23",
+   "title": "Brooks Film Screening: It's a Wonderful Life",
+   "category": "show",
+   "start": "2026-11-26T18:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "National Concert Hall",
+    "address": "Earlsfort Terrace, Dublin 2, D02 N527",
+    "lat": 53.3346479,
+    "lon": -6.2587823
+   },
+   "url": "https://www.nch.ie/all-events-listing/brooks-film-screening-nov26/",
+   "price": "€80",
+   "notes": "Screening in the private Brooks cinema with canapés and a drink beforehand. Low availability.",
+   "drive": {
+    "km": 6.6,
+    "minutes": 26
+   },
+   "transit": {
+    "minutes": 43,
+    "routes": "15A"
    }
   },
   {
@@ -581,7 +606,7 @@
     "lon": -6.2715
    },
    "url": "https://www.stpatrickscathedral.ie/event/christmas-by-candlelight-2",
-   "price": "€45–€60",
+   "price": "€35–€50",
    "notes": "West End singers with a live band. Doors 7:30pm.",
    "drive": {
     "km": 6.4,
@@ -659,6 +684,39 @@
    }
   },
   {
+   "id": "2026-12-03-stmichaels-musicforawintersevening",
+   "added": "2026-11-23",
+   "title": "Music for a Winters Evening",
+   "category": "concert",
+   "start": "2026-12-03T19:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "St Michael's College Concert Hall",
+    "address": "Ailesbury Road, Dublin 4",
+    "lat": 53.32008,
+    "lon": -6.21656
+   },
+   "url": "https://www.eventbrite.ie/e/music-for-a-winters-evening-tickets-2005079430552",
+   "notes": "Christmas show by St Michael's College students, staff and parents. Free parking."
+  },
+  {
+   "id": "2026-12-03-rds-averydublinchristmasmerr",
+   "added": "2026-11-23",
+   "title": "A Very Dublin Christmas: Merry Swiftmas",
+   "category": "concert",
+   "start": "2026-12-03T19:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "RDS Simmonscourt",
+    "address": "Simmonscourt Road, Ballsbridge, Dublin 4",
+    "lat": 53.32545,
+    "lon": -6.22573
+   },
+   "url": "https://dublin.ie/whats-on/listings/a-very-dublin-christmas/",
+   "price": "From €32.65",
+   "notes": "Festive orchestral singalong with a 15-piece orchestra."
+  },
+  {
    "id": "2026-12-03-newman-choralscholarsachoralcel",
    "added": "2026-11-06",
    "title": "Choral Scholars: A Choral Celebration of Christmas",
@@ -721,7 +779,7 @@
     "lon": -6.2715
    },
    "url": "https://www.stpatrickscathedral.ie/event/christmas-by-candlelight-3/",
-   "price": "€45–€60",
+   "price": "€35–€50",
    "notes": "West End singers with a live band. Doors 7:30pm.",
    "drive": {
     "km": 6.4,
@@ -839,6 +897,23 @@
    "notes": "Christmas party night with three-course dinner, Al Porter, Mary Byrne and Fred Cooke; ages 16+. Other nights may be listed."
   },
   {
+   "id": "2026-12-04-rds-averydublinchristmaslove",
+   "added": "2026-11-23",
+   "title": "A Very Dublin Christmas: Love Actually in Concert",
+   "category": "concert",
+   "start": "2026-12-04T19:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "RDS Simmonscourt",
+    "address": "Simmonscourt Road, Ballsbridge, Dublin 4",
+    "lat": 53.32545,
+    "lon": -6.22573
+   },
+   "url": "https://dublin.ie/whats-on/listings/a-very-dublin-christmas/",
+   "price": "From €32.65",
+   "notes": "The film with its score and choir performed live."
+  },
+  {
    "id": "2026-12-04-mill-themagicandmusicofchrist",
    "added": "2026-11-05",
    "title": "The Magic and Music of Christmas",
@@ -913,6 +988,23 @@
    }
   },
   {
+   "id": "2026-12-05-rds-averydublinchristmastheg",
+   "added": "2026-11-23",
+   "title": "A Very Dublin Christmas: The Grinch in Concert",
+   "category": "family",
+   "start": "2026-12-05T10:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "RDS Simmonscourt",
+    "address": "Simmonscourt Road, Ballsbridge, Dublin 4",
+    "lat": 53.32545,
+    "lon": -6.22573
+   },
+   "url": "https://dublin.ie/whats-on/listings/a-very-dublin-christmas/",
+   "price": "From €32.65",
+   "notes": "Dr. Seuss' How the Grinch Stole Christmas with a live orchestra; family morning show."
+  },
+  {
    "id": "2026-12-05-mill-pinocchio",
    "added": "2026-11-10",
    "title": "Pinocchio",
@@ -961,6 +1053,23 @@
     "minutes": 118,
     "routes": "F2, 101"
    }
+  },
+  {
+   "id": "2026-12-05-rathfarnhamcastle-rtgpresentschristmasatth",
+   "added": "2026-11-23",
+   "title": "RTG presents 'Christmas at the Castle'",
+   "category": "show",
+   "start": "2026-12-05T15:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "Rathfarnham Castle",
+    "address": "Rathfarnham Road, Dublin 14, D14 K3T6",
+    "lat": 53.29803,
+    "lon": -6.28352
+   },
+   "url": "https://www.eventbrite.ie/e/rtg-presents-christmas-at-the-castle-tickets-2004882067233",
+   "price": "€12",
+   "notes": "Sold out. Rathfarnham Theatre Group: festive drama, music, poetry and storytelling; ages 12+."
   },
   {
    "id": "2026-12-05-newman-ascoltaangels",
@@ -1218,6 +1327,30 @@
    "notes": "Festive night of 1970s hits."
   },
   {
+   "id": "2026-12-06-peppercanister-adventchoralservice",
+   "added": "2026-11-23",
+   "title": "Advent Choral Service",
+   "category": "carols",
+   "start": "2026-12-06T11:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "Pepper Canister Church (St Stephen's)",
+    "address": "7 Mount Street Crescent, Dublin 2, D02 HC65",
+    "lat": 53.3368542,
+    "lon": -6.2439386
+   },
+   "url": "https://www.eventbrite.ie/e/advent-choral-service-on-december-6-in-the-pepper-canister-church-tickets-2004658482485",
+   "notes": "Second Sunday of Advent service with full choir and organ. Doors 10:45am.",
+   "drive": {
+    "km": 6.9,
+    "minutes": 24
+   },
+   "transit": {
+    "minutes": 48,
+    "routes": "F2, 38"
+   }
+  },
+  {
    "id": "2026-12-06-grandmalahide-bppacharitychristmasconc",
    "added": "2026-11-06",
    "title": "BPPA Charity Christmas Concert",
@@ -1367,7 +1500,7 @@
     "routes": "15A"
    },
    "price": "€30–€38",
-   "notes": "Song, dance and orchestra; the choir's 50th anniversary. Low availability."
+   "notes": "Sold out. Song, dance and orchestra; the choir's 50th anniversary."
   },
   {
    "id": "2026-12-06-navanrd-christmasoholynightwitht",
@@ -1812,6 +1945,32 @@
    },
    "notes": "Charity concert. Mulled wine and canapés from 6pm.",
    "price": "€40"
+  },
+  {
+   "id": "2026-12-10-allhallows-dcucampuschristmaschoir",
+   "added": "2026-11-23",
+   "title": "DCU: Campus Christmas Choir",
+   "category": "concert",
+   "start": "2026-12-10T19:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "The Chapel, DCU All Hallows Campus",
+    "address": "Grace Park Road, Dublin 9, D09 N920",
+    "lat": 53.3708985,
+    "lon": -6.2489963
+   },
+   "url": "https://www.eventbrite.ie/e/dcu-campus-christmas-choir-tickets-2004946367557",
+   "price": "Free",
+   "notes": "DCU staff and community choir; retiring collection. The chapel has filled to capacity in past years.",
+   "free": true,
+   "drive": {
+    "km": 30.5,
+    "minutes": 33
+   },
+   "transit": {
+    "minutes": 68,
+    "routes": "F2, 16"
+   }
   },
   {
    "id": "2026-12-10-nch-thewonderofchristmasthep",
@@ -2592,6 +2751,24 @@
    "notes": "Doors 6pm. Free parking."
   },
   {
+   "id": "2026-12-13-donabate-christmascarolsfromaroun",
+   "added": "2026-11-23",
+   "title": "Christmas Carols from Around the World",
+   "category": "carols",
+   "start": "2026-12-13T18:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "St Patrick's Church, Donabate",
+    "address": "2 Main Street, Donabate, Co. Dublin, K36 KH27",
+    "lat": 53.48607,
+    "lon": -6.14811
+   },
+   "url": "https://www.eventbrite.ie/e/christmas-carols-from-around-the-world-tickets-2004917233416",
+   "price": "Free",
+   "notes": "The Lambay Singers with piano, harp, flute and strings; collection for St Vincent de Paul. Hot chocolate after in the Parish Centre.",
+   "free": true
+  },
+  {
    "id": "2026-12-13-sandford-dublingaymenschorusgifto",
    "added": "2026-11-05",
    "title": "Dublin Gay Men's Chorus: Gift of Light",
@@ -2695,7 +2872,8 @@
     "minutes": 40,
     "routes": "15A"
    },
-   "notes": "Doors 7:30pm."
+   "notes": "Doors 7:30pm.",
+   "price": "€35"
   },
   {
    "id": "2026-12-13-cccathedral-aidlinkchristmascarolcon",
@@ -2812,6 +2990,23 @@
    },
    "url": "https://www.eventbrite.ie/e/the-12-days-of-christmas-a-festive-concert-of-yuletide-choral-music-tickets-2004761508639",
    "notes": "Ranelagh Singers with Gonzaga College guests. Collection for the Alice Leahy Trust."
+  },
+  {
+   "id": "2026-12-14-bordgais-celinebyrneachristmascel",
+   "added": "2026-11-23",
+   "title": "Celine Byrne: A Christmas Celebration",
+   "category": "concert",
+   "start": "2026-12-14T19:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "Bord Gáis Energy Theatre",
+    "address": "Grand Canal Square, Docklands, Dublin 2",
+    "lat": 53.34425,
+    "lon": -6.24004
+   },
+   "url": "https://www.visitdublin.com/celine-byrne-a-christmas-celebration",
+   "price": "€60.90",
+   "notes": "The soprano sings carols and festive favourites with the RTÉ Concert Orchestra."
   },
   {
    "id": "2026-12-14-stpatricks-bubléchristmasbycandleli",
@@ -3700,6 +3895,31 @@
    }
   },
   {
+   "id": "2026-12-19-pavilion-elfscreening",
+   "added": "2026-11-23",
+   "title": "Elf (screening)",
+   "category": "family",
+   "start": "2026-12-19T17:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "Pavilion Theatre",
+    "address": "Marine Road, Dún Laoghaire",
+    "lat": 53.2936,
+    "lon": -6.1357
+   },
+   "url": "https://www.paviliontheatre.ie/events/view/elf26",
+   "price": "€7–€9",
+   "notes": "Christmas film screening (PG). Family ticket of 4 €28.",
+   "drive": {
+    "km": 19.5,
+    "minutes": 44
+   },
+   "transit": {
+    "minutes": 83,
+    "routes": "15A, then DART"
+   }
+  },
+  {
    "id": "2026-12-19-oreilly-christmasclassicsbytchai",
    "added": "2026-11-05",
    "title": "Christmas Classics by Tchaikovsky",
@@ -4292,7 +4512,7 @@
     "routes": "15A, F3"
    },
    "notes": "West End singers with a live band. Doors 7:30pm.",
-   "price": "€45–€60"
+   "price": "€35–€50"
   },
   {
    "id": "2026-12-21-nch-thegreatchristmasconcert",
