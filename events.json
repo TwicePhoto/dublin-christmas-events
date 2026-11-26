@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-26",
  "home": {
   "label": "D6W ED98",
   "lat": 53.30608,
@@ -22,8 +22,8 @@
     "lon": -6.26217
    },
    "url": "https://gatetheatre.ie/production/its-a-wonderful-life-by-mary-elliot-nelson-2026/",
-   "notes": "Listing not found, check before going. Stage play by Mary Elliot Nelson. Evenings 6:30pm, matinees 1pm.",
-   "linkGone": "2026-11-26"
+   "notes": "Stage play by Mary Elliot Nelson. Evenings 6:30pm, matinees 1pm.",
+   "price": "From €16.50"
   },
   {
    "id": "2026-11-20-helix-thehelixpantoneverland",
@@ -593,6 +593,22 @@
     "minutes": 87,
     "routes": "82, W4"
    }
+  },
+  {
+   "id": "2026-12-02-mountanville-christmasbycandlelight",
+   "added": "2026-11-26",
+   "title": "Christmas by Candlelight",
+   "category": "concert",
+   "start": "2026-12-02T19:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "Mount Anville School Chapel",
+    "address": "Mount Anville Road, Goatstown, Dublin 14, D14 A8P3",
+    "lat": 53.2933,
+    "lon": -6.2223
+   },
+   "url": "https://www.eventbrite.ie/e/christmas-by-candlelight-tickets-2004904043966",
+   "notes": "Festive music in the candlelit chapel, organised by the Sacred Heart Past Pupils Benevolent Fund. Ends 9:30pm."
   },
   {
    "id": "2026-12-02-stpatricks-christmasbycandlelight",
@@ -2138,7 +2154,8 @@
     "minutes": 12,
     "routes": "15A or F2"
    },
-   "notes": "Barbara Galvin, Jeremy Morgan and Kenneth O'Regan with piano, violin and cello. Doors 7pm."
+   "notes": "Barbara Galvin, Jeremy Morgan and Kenneth O'Regan with piano, violin and cello. Doors 7pm.",
+   "price": "€16–€25"
   },
   {
    "id": "2026-12-11-stpatricks-bachchristmasoratorio",
@@ -2257,6 +2274,23 @@
     "minutes": 40,
     "routes": "15A"
    }
+  },
+  {
+   "id": "2026-12-11-helix-abbaforever",
+   "added": "2026-11-26",
+   "title": "ABBA Forever",
+   "category": "show",
+   "start": "2026-12-11T20:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "The Helix",
+    "address": "Collins Avenue, Glasnevin, Dublin 9, D09 FW22",
+    "lat": 53.38658,
+    "lon": -6.25886
+   },
+   "url": "https://www.thehelix.ie/abbaforever2026",
+   "price": "€34",
+   "notes": "ABBA tribute billed as a Christmas party; date added due to demand (also Thu 26 Nov at 8pm). Plus booking fee."
   },
   {
    "id": "2026-12-12-stbarts-noëlmorningtonsingerslun",
@@ -3082,7 +3116,7 @@
     "routes": "15A"
    },
    "price": "€32–€52",
-   "notes": "The 8pm show is sold out; the 3pm show has low availability."
+   "notes": "Both the 3pm and 8pm shows have low availability."
   },
   {
    "id": "2026-12-15-pavilion-cinemaandrrieus2026chris",
@@ -3327,9 +3361,9 @@
     "lat": 53.3367333,
     "lon": -6.2750908
    },
-   "url": "https://www.eventbrite.ie/e/christmas-hootenanny-with-liam-winnett-tickets-2003450500378",
+   "url": "https://www.visitdublin.com/christmas-hootenanny-with-liam-winnett",
    "price": "€65",
-   "notes": "Listing not found, check before going. Includes three-course dinner; group bookings of 6–40.",
+   "notes": "Includes three-course dinner; group bookings of 6–40.",
    "drive": {
     "km": 5.3,
     "minutes": 14
@@ -3337,8 +3371,7 @@
    "transit": {
     "minutes": 25,
     "routes": "F2"
-   },
-   "linkGone": "2026-11-20"
+   }
   },
   {
    "id": "2026-12-17-skerries-hallelujahchristmasskerr",
@@ -3631,7 +3664,7 @@
     "routes": "15A"
    },
    "price": "€23–€30",
-   "notes": "Several shows a day until Sunday 20 December; most have low availability. Family ticket €95.",
+   "notes": "Several shows a day until Sunday 20 December. Sat 19 Dec 1pm and 3:30pm and Sun 20 Dec 1pm and 3:30pm are sold out; others have low availability. Family ticket €95.",
    "endDate": "2026-12-20"
   },
   {
@@ -4238,7 +4271,7 @@
     "lon": -6.3507105
    },
    "url": "https://www.eventbrite.co.uk/e/santas-supershow-in-dublin-tickets-2003607840988",
-   "notes": "Sold out. One-hour family stage show; the 12:30pm matinee is also sold out.",
+   "notes": "Sold out. One-hour family stage show; the 12:30pm matinee and the 4:30pm evening show are also sold out.",
    "drive": {
     "km": 3.6,
     "minutes": 7
@@ -4630,7 +4663,8 @@
    "transit": {
     "minutes": 34,
     "routes": "F2"
-   }
+   },
+   "price": "€19.90"
   },
   {
    "id": "2026-12-23-stpatricks-thesnowman",
@@ -4806,7 +4840,7 @@
     "lat": 53.2695,
     "lon": -6.2865
    },
-   "url": "https://knocklyonconcertband.ie/2025/11/21/christmas-concert-2025-the-magic-of-christmas/",
+   "url": "https://knocklyonconcertband.ie/2026/11/24/upcoming-christmas-concert-2026/",
    "usual": "Usually a mid-December Sunday at 3pm; about €10, under-12s free.",
    "drive": {
     "km": 7.2,
@@ -4815,7 +4849,8 @@
    "transit": {
     "minutes": 71,
     "routes": "15A, 74"
-   }
+   },
+   "notes": "2026 concert announced; date and details are on the band's flyer."
   },
   {
    "id": "tbc-marlay-ecumenicalcarolservicein",
