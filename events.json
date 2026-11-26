@@ -355,6 +355,22 @@
    }
   },
   {
+   "id": "2026-11-29-stgeorgesthomas-alltogetherchristmaschoi",
+   "added": "2026-11-26",
+   "title": "All Together Christmas Choir",
+   "category": "concert",
+   "start": "2026-11-29T17:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "St George's and St Thomas' Church",
+    "address": "Cathal Brugha Street, Dublin 1",
+    "lat": 53.35245,
+    "lon": -6.25957
+   },
+   "url": "https://www.eventbrite.ie/e/all-together-christmas-choir-tickets-2004278392626",
+   "notes": "Christmas concert by the All Together Choir (Flash Choir). Bring clothing donations if you can."
+  },
+  {
    "id": "2026-11-29-stpatricks-adventprocessionbycandle",
    "added": "2026-11-06",
    "title": "Advent Procession by Candlelight",
@@ -441,6 +457,22 @@
    },
    "url": "https://www.eventbrite.co.uk/e/taneys-walking-nativity-experience-tickets-2004184413532",
    "notes": "Sold out. Outdoor walking nativity with carols; doors 1:50pm."
+  },
+  {
+   "id": "2026-11-29-taney-taneyadventcarolservice",
+   "added": "2026-11-26",
+   "title": "Taney Advent Carol Service",
+   "category": "carols",
+   "start": "2026-11-29T19:30",
+   "timeKnown": false,
+   "venue": {
+    "name": "Christ Church Taney",
+    "address": "Taney Road, Dundrum, Dublin 14, D14 AX78",
+    "lat": 53.29094,
+    "lon": -6.23819
+   },
+   "url": "https://dublin.anglican.org/news/2026/11/23/taney-advent-carol-service",
+   "notes": "Advent carols with Taney Parish and the Stedfast Band. All welcome; check the time with the parish."
   },
   {
    "id": "2026-11-30-cccathedral-shopperscarolsbelvederec",
@@ -650,6 +682,24 @@
    },
    "url": "https://www.eventbrite.com/e/the-drag-nativity-tickets-2004186483724",
    "notes": "Comedic drag retelling of the Nativity by The Queer Cabaret. Adults."
+  },
+  {
+   "id": "2026-12-02-marlayhouse-sherlockholmesandthechri",
+   "added": "2026-11-26",
+   "title": "Sherlock Holmes and the Christmas Carbuncle",
+   "category": "show",
+   "start": "2026-12-02T20:00",
+   "timeKnown": true,
+   "endDate": "2026-12-12",
+   "venue": {
+    "name": "Marlay House",
+    "address": "Marlay Park, Grange Road, Rathfarnham, Dublin 16, D16 W5F7",
+    "lat": 53.27776,
+    "lon": -6.26959
+   },
+   "url": "https://www.milltheatre.ie/events/sherlock-holmes-and-the-christmas-carbuncle/",
+   "price": "€18–€20",
+   "notes": "Festive detective comedy with carols. 2–5 and 9–12 Dec at 8pm; listed by dlr Mill Theatre."
   },
   {
    "id": "2026-12-03-cccathedral-shopperscarolsmountcarme",
@@ -1496,6 +1546,22 @@
    "notes": "35-piece orchestra with singers Shóna O'Sullivan and Simon Morgan; part of the Coastal Music Festival."
   },
   {
+   "id": "2026-12-06-grosvenorbaptist-contemporarycarolsbycand",
+   "added": "2026-11-26",
+   "title": "Contemporary Carols by Candlelight",
+   "category": "carols",
+   "start": "2026-12-06T18:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "Grosvenor Road Baptist Church",
+    "address": "15A Grosvenor Road, Rathmines, Dublin 6, D06 AH26",
+    "lat": 53.31987,
+    "lon": -6.272
+   },
+   "url": "https://grosvenorbaptist.org/calendar",
+   "notes": "Candlelit carol service."
+  },
+  {
    "id": "2026-12-06-nch-achristmascelebrationdub",
    "added": "2026-11-05",
    "title": "A Christmas Celebration — Dublin County Choir",
@@ -1891,6 +1957,23 @@
    }
   },
   {
+   "id": "2026-12-09-portobellohall-thegoodcraicchoirlivefor",
+   "added": "2026-11-26",
+   "title": "The Good Craic Choir – Live for Christmas!",
+   "category": "concert",
+   "start": "2026-12-09T20:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "Portobello Community Hall",
+    "address": "46 Bloomfield Avenue, Portobello, Dublin 8, D08 AY98",
+    "lat": 53.33167,
+    "lon": -6.27156
+   },
+   "url": "https://www.eventbrite.ie/e/the-good-craic-choir-live-for-christmas-tickets-2004082093490",
+   "price": "€16",
+   "notes": "Festive songs from a local choir, with mulled wine and mince pies; 25% of sales go to Dublin Simon Community."
+  },
+  {
    "id": "2026-12-10-cccathedral-christmaswiththechoirofc",
    "added": "2026-11-05",
    "title": "Christmas with the Choir of Christ Church Cathedral",
@@ -1991,6 +2074,24 @@
    }
   },
   {
+   "id": "2026-12-10-stmaelruains-firhousesingerschristmas",
+   "added": "2026-11-26",
+   "title": "Firhouse Singers Christmas Choir Concert",
+   "category": "concert",
+   "start": "2026-12-10T19:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "St Maelruain's Church, Tallaght",
+    "address": "Old Blessington Road, Tallaght Village, Dublin 24, D24 FY51",
+    "lat": 53.28926,
+    "lon": -6.3647
+   },
+   "url": "https://www.stmaelruains.ie",
+   "price": "Free",
+   "notes": "Admission free, with a collection for Sensational Kids.",
+   "free": true
+  },
+  {
    "id": "2026-12-10-nch-thewonderofchristmasthep",
    "added": "2026-11-06",
    "title": "The Wonder of Christmas: The Palestrina Choir",
@@ -2013,6 +2114,32 @@
    "transit": {
     "minutes": 43,
     "routes": "15A"
+   }
+  },
+  {
+   "id": "2026-12-10-dundrumpc-christmasatdundrum",
+   "added": "2026-11-26",
+   "title": "Christmas at Dundrum",
+   "category": "show",
+   "start": "2026-12-10T20:00",
+   "timeKnown": true,
+   "endDate": "2026-12-12",
+   "venue": {
+    "name": "Dundrum Parish Centre",
+    "address": "Holy Cross Church, Main Street, Dundrum, Dublin 14",
+    "lat": 53.28945,
+    "lon": -6.24413
+   },
+   "url": "https://www.milltheatre.ie/events/christmas-at-dundrum/",
+   "price": "€16–€18",
+   "notes": "Balally Players evening of carols, comedy, songs and recitations, with mulled wine and mince pies. Three performances.",
+   "drive": {
+    "km": 7.7,
+    "minutes": 25
+   },
+   "transit": {
+    "minutes": 56,
+    "routes": "15A, S4, 44"
    }
   },
   {
@@ -2293,6 +2420,46 @@
    "notes": "ABBA tribute billed as a Christmas party; date added due to demand (also Thu 26 Nov at 8pm). Plus booking fee."
   },
   {
+   "id": "2026-12-11-stfinians-awinterslightluxbrumalis",
+   "added": "2026-11-26",
+   "title": "A Winter's Light | Lux Brumalis",
+   "category": "concert",
+   "start": "2026-12-11T20:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "St Finian's Lutheran Church",
+    "address": "24 Adelaide Road, Dublin 2, D02 XP21",
+    "lat": 53.332338,
+    "lon": -6.2566233
+   },
+   "url": "https://www.eventbrite.ie/e/a-winters-light-lux-brumalis-tickets-2004827227205",
+   "notes": "Christmas choral concert of carols and choral works from several centuries. Doors 7:30pm.",
+   "drive": {
+    "km": 6.2,
+    "minutes": 20
+   },
+   "transit": {
+    "minutes": 42,
+    "routes": "82"
+   }
+  },
+  {
+   "id": "2026-12-11-stjohnsclontarf-theseafieldsingerschrist",
+   "added": "2026-11-26",
+   "title": "The Seafield Singers – Christmas Concert",
+   "category": "concert",
+   "start": "2026-12-11T20:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "St John the Baptist Church, Clontarf",
+    "address": "Seafield Road West, Clontarf, Dublin 3",
+    "lat": 53.36413,
+    "lon": -6.2025
+   },
+   "url": "https://www.eventbrite.ie/e/the-seafield-singers-christmas-concert-tickets-2005280109789",
+   "notes": "60-voice choir with a guest soloist and organist."
+  },
+  {
    "id": "2026-12-12-stbarts-noëlmorningtonsingerslun",
    "added": "2026-11-05",
    "title": "Noël — Mornington Singers Lunchtime Concert",
@@ -2315,6 +2482,30 @@
     "routes": "15A, S2"
    },
    "notes": "Almost full."
+  },
+  {
+   "id": "2026-12-12-stanns-themusicalsuspectsachora",
+   "added": "2026-11-26",
+   "title": "The Musical Suspects – A Choral Christmas Special",
+   "category": "concert",
+   "start": "2026-12-12T13:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "St Ann's Church",
+    "address": "18 Dawson Street, Dublin 2, D02 YV57",
+    "lat": 53.3405,
+    "lon": -6.258
+   },
+   "url": "https://www.eventbrite.com/e/the-musical-suspects-a-choral-christmas-special-tickets-2004770344066",
+   "notes": "Lunchtime concert of Christmas classics and modern favourites. Ends 2:30pm.",
+   "drive": {
+    "km": 7.2,
+    "minutes": 28
+   },
+   "transit": {
+    "minutes": 42,
+    "routes": "15A, F3"
+   }
   },
   {
    "id": "2026-12-12-newman-solasnanollaglightofchri",
@@ -2674,6 +2865,22 @@
    "notes": "Katy Kelly, Annalisa Monticelli and Brian McIntyre, with guest Eoin Hynes."
   },
   {
+   "id": "2026-12-13-stcatherines-dublinyouthchoirahollyjo",
+   "added": "2026-11-26",
+   "title": "Dublin Youth Choir: A Holly, Jolly Christmas",
+   "category": "family",
+   "start": "2026-12-13T15:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "St Catherine's Church, Meath Street",
+    "address": "Meath Street, Dublin 8, D08 P042",
+    "lat": 53.34211,
+    "lon": -6.27862
+   },
+   "url": "https://www.eventbrite.ie/e/dublin-youth-choir-a-holly-jolly-christmas-tickets-2003943738667",
+   "notes": "Christmas performance by Dublin Youth Choir's youngest members. Doors 2:30pm."
+  },
+  {
    "id": "2026-12-13-stpatricks-carolsforall",
    "added": "2026-11-06",
    "title": "Carols for All",
@@ -2844,6 +3051,22 @@
    },
    "url": "https://www.eventbrite.ie/e/christmas-with-cantairi-tickets-2004550128395",
    "notes": "Cantairí Óga Átha Cliath sing traditional carols plus Handel and Rutter. About 90 minutes."
+  },
+  {
+   "id": "2026-12-13-stcatherines-dublinyouthchoirwinterwo",
+   "added": "2026-11-26",
+   "title": "Dublin Youth Choir: Winter Wonderland",
+   "category": "concert",
+   "start": "2026-12-13T19:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "St Catherine's Church, Meath Street",
+    "address": "Meath Street, Dublin 8, D08 P042",
+    "lat": 53.34211,
+    "lon": -6.27862
+   },
+   "url": "https://www.eventbrite.ie/e/dublin-youth-choir-winter-wonderland-tickets-2003943840973",
+   "notes": "Festive concert by the Training and Intermediate Choirs with DYC Pathways singers. Doors 6:30pm."
   },
   {
    "id": "2026-12-13-castleknockolmc-thisholynight",
@@ -4429,6 +4652,30 @@
    }
   },
   {
+   "id": "2026-12-20-kimmage-kimmagemanorparishcarols",
+   "added": "2026-11-26",
+   "title": "Kimmage Manor Parish Carol Service",
+   "category": "carols",
+   "start": "2026-12-20T19:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "Kimmage Manor Church",
+    "address": "Whitehall Road, Kimmage, Dublin 12",
+    "lat": 53.3103,
+    "lon": -6.3073
+   },
+   "url": "https://www.kimmagemanorparish.org/blank-9-5-1",
+   "notes": "Annual parish carol service.",
+   "drive": {
+    "km": 1.1,
+    "minutes": 3
+   },
+   "transit": {
+    "minutes": 12,
+    "routes": "15A or F2"
+   }
+  },
+  {
    "id": "2026-12-21-nch-nsoichristmaslunchtime",
    "added": "2026-11-06",
    "title": "NSOI Christmas Lunchtime",
@@ -4523,6 +4770,22 @@
     "minutes": 49,
     "routes": "F2, 151"
    }
+  },
+  {
+   "id": "2026-12-21-clondalkinlib-christmasconcertwiththel",
+   "added": "2026-11-26",
+   "title": "Christmas Concert with the Local Vocals",
+   "category": "concert",
+   "start": "2026-12-21T18:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "Clondalkin Library",
+    "address": "Monastery Road, Clondalkin, Dublin 22, D22 XP03",
+    "lat": 53.32071,
+    "lon": -6.38848
+   },
+   "url": "https://www.eventbrite.ie/e/christmas-concert-with-the-local-vocals-tickets-2005299470698",
+   "notes": "Hour-long evening concert by the Local Vocals choir."
   },
   {
    "id": "2026-12-21-stpatricks-christmasbycandlelight",
