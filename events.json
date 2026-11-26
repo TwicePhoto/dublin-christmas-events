@@ -4530,6 +4530,24 @@
    }
   },
   {
+   "id": "2026-12-20-customhouse-christmascarolsatthecusto",
+   "added": "2026-11-26",
+   "title": "Christmas Carols at the Custom House",
+   "category": "carols",
+   "start": "2026-12-20T15:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "Custom House Visitor Centre",
+    "address": "Custom House Quay, Dublin 1, D01 W6X0",
+    "lat": 53.3486,
+    "lon": -6.2531
+   },
+   "url": "https://heritageireland.ie/whats-on/christmas-carols-at-the-custom-house",
+   "price": "Free",
+   "notes": "North Clondalkin Community Choir sings carols under the Custom House dome. Free, but book a ticket in advance.",
+   "free": true
+  },
+  {
    "id": "2026-12-20-stpatricks-serviceofninelessonsandc",
    "added": "2026-11-06",
    "title": "Service of Nine Lessons and Carols",
