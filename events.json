@@ -22,7 +22,8 @@
     "lon": -6.26217
    },
    "url": "https://gatetheatre.ie/production/its-a-wonderful-life-by-mary-elliot-nelson-2026/",
-   "notes": "Stage play by Mary Elliot Nelson. Evenings 6:30pm, matinees 1pm."
+   "notes": "Listing not found, check before going. Stage play by Mary Elliot Nelson. Evenings 6:30pm, matinees 1pm.",
+   "linkGone": "2026-11-26"
   },
   {
    "id": "2026-11-20-helix-thehelixpantoneverland",
@@ -125,7 +126,7 @@
     "lon": -6.2587823
    },
    "url": "https://www.nch.ie/all-events-listing/sing-out-choir-christmas-concert-2/",
-   "notes": "Choir led by Jennifer McMahon.",
+   "notes": "Listing not found, check before going. Choir led by Jennifer McMahon.",
    "drive": {
     "km": 6.6,
     "minutes": 26
@@ -133,7 +134,8 @@
    "transit": {
     "minutes": 43,
     "routes": "15A"
-   }
+   },
+   "linkGone": "2026-11-26"
   },
   {
    "id": "2026-11-25-ark-achristmascarol",
