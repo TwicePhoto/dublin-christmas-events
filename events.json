@@ -221,7 +221,7 @@
    },
    "url": "https://www.nch.ie/all-events-listing/brooks-film-screening-nov26/",
    "price": "€80",
-   "notes": "Screening in the private Brooks cinema with canapés and a drink beforehand. Low availability.",
+   "notes": "Listing not found, check before going. Screening in the private Brooks cinema with canapés and a drink beforehand. Low availability.",
    "drive": {
     "km": 6.6,
     "minutes": 26
@@ -229,7 +229,8 @@
    "transit": {
     "minutes": 43,
     "routes": "15A"
-   }
+   },
+   "linkGone": "2026-11-28"
   },
   {
    "id": "2026-11-26-civic-christmascountrywiththes",
