@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-11-30",
  "home": {
   "label": "D6W ED98",
   "lat": 53.30608,
@@ -21,10 +21,9 @@
     "lat": 53.35307,
     "lon": -6.26217
    },
-   "url": "https://gatetheatre.ie/production/its-a-wonderful-life-by-mary-elliot-nelson-2026/",
-   "notes": "Listing not found, check before going. Stage play by Mary Elliot Nelson. Evenings 6:30pm, matinees 1pm.",
-   "price": "From €16.50",
-   "linkGone": "2026-11-27"
+   "url": "https://gatetheatre.ie/?p=12022",
+   "notes": "Stage play by Mary Elliot Nelson. Evenings 6:30pm, matinees 1pm.",
+   "price": "From €16.50"
   },
   {
    "id": "2026-11-20-helix-thehelixpantoneverland",
@@ -3341,7 +3340,7 @@
     "routes": "15A"
    },
    "price": "€32–€52",
-   "notes": "Both the 3pm and 8pm shows have low availability."
+   "notes": "Sold out. Both the 3pm and 8pm shows are sold out."
   },
   {
    "id": "2026-12-15-pavilion-cinemaandrrieus2026chris",
@@ -5156,6 +5155,156 @@
     "minutes": 50,
     "routes": "15A, 16"
    }
+  },
+  {
+   "id": "2026-12-21-sandford-goodpeopleallthischristm",
+   "added": "2026-11-30",
+   "title": "Good People All This Christmas Time: Dulciana Vocal Ensemble",
+   "category": "concert",
+   "start": "2026-12-21T20:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "Sandford Parish Church",
+    "address": "Sandford Road, Ranelagh, Dublin 6",
+    "lat": 53.3201,
+    "lon": -6.2487
+   },
+   "url": "https://dulcianavocalensemble.com/concerts-all/good-people-all-78f54",
+   "notes": "Upper-voices choir sings carols and seasonal music old and new.",
+   "drive": {
+    "km": 7.3,
+    "minutes": 25
+   },
+   "transit": {
+    "minutes": 45,
+    "routes": "15A, S2"
+   }
+  },
+  {
+   "id": "2026-12-03-cccathedral-anturasabhailethejourney",
+   "added": "2026-11-30",
+   "title": "An Turas Abhaile: The Journey Home",
+   "category": "concert",
+   "start": "2026-12-03T20:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "Christ Church Cathedral",
+    "address": "Christchurch Place, Dublin 8, D08 TF98",
+    "lat": 53.343513,
+    "lon": -6.2710602
+   },
+   "url": "https://www.eventbrite.ie/e/an-turas-abhaile-the-journey-home-tickets-2002198349160",
+   "notes": "Christmas evening of bilingual folk and trad with Liam Ó Maonlaí, Síle Denvir and others, for Focus Ireland. Doors 7:30pm.",
+   "drive": {
+    "km": 6,
+    "minutes": 25
+   },
+   "transit": {
+    "minutes": 38,
+    "routes": "150"
+   }
+  },
+  {
+   "id": "2026-12-18-whitefriar-therampartsliveatchristm",
+   "added": "2026-11-30",
+   "title": "The Ramparts: Live at Christmas",
+   "category": "concert",
+   "start": "2026-12-18T19:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "Whitefriar Street Church",
+    "address": "56 Aungier Street, Dublin 2, D02 YF57",
+    "lat": 53.3398987,
+    "lon": -6.2659666
+   },
+   "url": "https://entertainment.ie/events/event/show-dublin/whitefriar-street-church/the-ramparts-live-at-christmas/all-45185/",
+   "price": "€20",
+   "notes": "Second date of The Ramparts' festive show of popular Christmas songs.",
+   "drive": {
+    "km": 6.4,
+    "minutes": 25
+   },
+   "transit": {
+    "minutes": 40,
+    "routes": "15A"
+   }
+  },
+  {
+   "id": "2026-12-11-axis-singaxisballymuncommunit",
+   "added": "2026-11-30",
+   "title": "SING: Axis Ballymun Community Choir Christmas Gala Concert",
+   "category": "concert",
+   "start": "2026-12-11T20:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "Axis Arts Centre",
+    "address": "9 Main Street, Ballymun, Dublin 9, D09 Y9W0",
+    "lat": 53.39605,
+    "lon": -6.26274
+   },
+   "url": "https://www.axisballymun.ie/sing",
+   "notes": "Ballymun community choir's festive gala with Chamber Choir Ireland."
+  },
+  {
+   "id": "2026-12-18-westland-candlelightchristmasmovi",
+   "added": "2026-11-30",
+   "title": "Candlelight: Christmas Movie Soundtracks",
+   "category": "concert",
+   "start": "2026-12-18T19:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "St Andrew's Church, Westland Row",
+    "address": "44 Westland Row, Dublin 2, D02 W274",
+    "lat": 53.3432378,
+    "lon": -6.2496404
+   },
+   "url": "https://feverup.com/m/620447/en",
+   "price": "€27–€46",
+   "notes": "One-hour candlelit concert of Christmas film music. Also at 9pm.",
+   "drive": {
+    "km": 7.9,
+    "minutes": 27
+   },
+   "transit": {
+    "minutes": 45,
+    "routes": "82"
+   }
+  },
+  {
+   "id": "2026-12-17-smockalley-eggerellathecabaretpanto",
+   "added": "2026-11-30",
+   "title": "EGGERELLA: The Cabaret Panto",
+   "category": "show",
+   "start": "2026-12-17T19:30",
+   "timeKnown": true,
+   "endDate": "2026-12-19",
+   "venue": {
+    "name": "Smock Alley Theatre",
+    "address": "6-7 Exchange Street Lower, Temple Bar, Dublin 8, D08 EH67",
+    "lat": 53.34475,
+    "lon": -6.26985
+   },
+   "url": "https://www.visitdublin.com/eggerella-the-cabaret-panto-dec-2026",
+   "price": "€28",
+   "notes": "Queer cabaret panto with drag, burlesque and comedy. Ages 16+."
+  },
+  {
+   "id": "2026-12-10-smockalley-averycorporatechristmasp",
+   "added": "2026-11-30",
+   "title": "A Very Corporate Christmas Party!",
+   "category": "show",
+   "start": "2026-12-10T19:30",
+   "timeKnown": true,
+   "endDate": "2026-12-12",
+   "venue": {
+    "name": "Smock Alley Theatre",
+    "address": "6-7 Exchange Street Lower, Temple Bar, Dublin 8, D08 EH67",
+    "lat": 53.34475,
+    "lon": -6.26985
+   },
+   "url": "https://dublin.ie/?p=102772",
+   "price": "€20–€22",
+   "notes": "Immersive comedy staged as an office Christmas party; show from 8:15pm. Ages 16+."
   }
  ]
 }
