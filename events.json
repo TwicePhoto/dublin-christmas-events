@@ -517,7 +517,7 @@
    },
    "url": "https://www.nch.ie/all-events-listing/jingle-all-the-way-nov26/",
    "price": "€15–€30",
-   "notes": "Rathfarnham Concert Band Society with Ballyroan-area school choirs and Loreto Beaufort. Low availability.",
+   "notes": "Listing not found, check before going. Rathfarnham Concert Band Society with Ballyroan-area school choirs and Loreto Beaufort. Low availability.",
    "drive": {
     "km": 6.6,
     "minutes": 26
@@ -525,7 +525,8 @@
    "transit": {
     "minutes": 43,
     "routes": "15A"
-   }
+   },
+   "linkGone": "2026-12-02"
   },
   {
    "id": "2026-12-01-newman-choralscholarsachoralcel",
