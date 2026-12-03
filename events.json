@@ -22,8 +22,9 @@
     "lon": -6.26217
    },
    "url": "https://gatetheatre.ie/production/its-a-wonderful-life-by-mary-elliot-nelson-2026/",
-   "notes": "Stage play by Mary Elliot Nelson. Evenings 6:30pm, matinees 1pm. Low ticket availability.",
-   "price": "From €16.50"
+   "notes": "Listing not found, check before going. Stage play by Mary Elliot Nelson. Evenings 6:30pm, matinees 1pm. Low ticket availability.",
+   "price": "From €16.50",
+   "linkGone": "2026-12-03"
   },
   {
    "id": "2026-11-20-helix-thehelixpantoneverland",
@@ -566,7 +567,7 @@
    },
    "url": "https://www.paviliontheatre.ie/events/view/abba2026",
    "price": "€32",
-   "notes": "Sold out. Also Wed 2 Dec at 8pm; waitlist on the Pavilion website.",
+   "notes": "Listing not found, check before going. Sold out. Also Wed 2 Dec at 8pm; waitlist on the Pavilion website.",
    "drive": {
     "km": 19.5,
     "minutes": 44
@@ -574,7 +575,8 @@
    "transit": {
     "minutes": 83,
     "routes": "15A, then DART"
-   }
+   },
+   "linkGone": "2026-12-03"
   },
   {
    "id": "2026-12-02-civic-ticklesanddottiearefreez",
