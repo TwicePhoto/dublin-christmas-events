@@ -942,7 +942,7 @@
    },
    "url": "https://www.nch.ie/all-events-listing/swing-into-christmas-dec26/",
    "price": "€20–€22",
-   "notes": "Sold out. Stella Bass with piano trio.",
+   "notes": "Listing not found, check before going. Sold out. Stella Bass with piano trio.",
    "drive": {
     "km": 6.6,
     "minutes": 26
@@ -950,7 +950,8 @@
    "transit": {
     "minutes": 43,
     "routes": "15A"
-   }
+   },
+   "linkGone": "2026-12-05"
   },
   {
    "id": "2026-12-04-taylors-alschristmasparty",
@@ -1033,7 +1034,8 @@
     "routes": "15A, then DART"
    },
    "price": "€27–€30",
-   "notes": "Sold out. Waitlist on the Pavilion website."
+   "notes": "Listing not found, check before going. Sold out. Waitlist on the Pavilion website.",
+   "linkGone": "2026-12-05"
   },
   {
    "id": "2026-12-04-lucan-themerriestofmusic",
