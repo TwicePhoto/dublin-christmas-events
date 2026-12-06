@@ -108,7 +108,8 @@ def notices(text: str) -> list[str]:
     out = []
     for raw in re.split(r"\n\s*\n|\n", text):
         line = re.sub(r"\s+", " ", html.unescape(raw)).strip()
-        if 20 <= len(line) <= 700 and KEYWORDS.search(line):
+        if 20 <= len(line) <= 700 and KEYWORDS.search(line) \
+                and (re.search(r"\d", line) or len(line) > 60):
             out.append(line)
     seen, unique = set(), []
     for line in out:
@@ -145,10 +146,29 @@ def main() -> int:
             if FOLLOW.search(label) or FOLLOW.search(urllib.parse.urlparse(href).path):
                 seen.add(href)
                 follow.append(href)
+        pdfs = []
         for href in follow[:MAX_FOLLOW]:
             try:
-                f2, t2, _ = read_page(href)
+                f2, t2, links2 = read_page(href)
                 found.append((f2, notices(t2)))
+                # Newsletter pages usually link this week's PDF: read the newest couple.
+                for h2, label2 in links2:
+                    if h2.lower().split("?")[0].endswith(".pdf") and h2 not in seen \
+                            and re.search(r"newsletter|bulletin|weekend|sunday|advent|christmas|december|20\d\d", h2 + " " + label2, re.I):
+                        seen.add(h2)
+                        pdfs.append(h2)
+            except Exception:
+                pass
+        # PDFs linked straight from the start page too.
+        for href, label in links:
+            if href.lower().split("?")[0].endswith(".pdf") and href not in seen \
+                    and re.search(r"newsletter|bulletin|christmas|carol|december", href + " " + label, re.I):
+                seen.add(href)
+                pdfs.insert(0, href)
+        for href in pdfs[:3]:
+            try:
+                f3, t3, _ = read_page(href)
+                found.append((f3, notices(t3)))
             except Exception:
                 pass
         lines = sum(len(n) for _, n in found)
@@ -165,7 +185,8 @@ def main() -> int:
     content = ("# Parish and local venue notices\n\n"
                "Christmas music notices copied each morning by the link checker from local sites "
                "that Claude's web reader can't open. Read by the Monday/Thursday update.\n\n"
-               + "\n\n".join(sections) + "\n")
+               + "\n\n".join(sections)
+               + "\n\n## Sites checked\n" + "\n".join(f"- {s}" for s in status) + "\n")
 
     old = open(OUT, encoding="utf-8").read() if os.path.exists(OUT) else ""
     old_body = old.split("\n", 1)[1] if old.startswith("Updated:") else old
