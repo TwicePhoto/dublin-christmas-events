@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-06",
  "home": {
   "label": "D6W ED98",
   "lat": 53.30608,
@@ -5328,6 +5328,47 @@
    "url": "https://feverup.com/m/713920",
    "price": "€25–€60.50",
    "notes": "Candlelit concert of Christmas favourites. Sundays 13 and 20 Dec, sessions at 6:30pm and 8:30pm; several seating zones already sold out."
+  },
+  {
+   "id": "2026-12-08-sttherese-carolsbycandlelight",
+   "added": "2026-12-06",
+   "title": "Carols by Candlelight",
+   "category": "carols",
+   "start": "2026-12-08T19:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "Church of St Thérèse",
+    "address": "The Rise, Mount Merrion",
+    "lat": 53.295345,
+    "lon": -6.2101007
+   },
+   "url": "http://www.stjudesparish.net/",
+   "price": "€10 (€5 over-65s, under-16s free)",
+   "notes": "Charity carol concert for Operation Smile, funding surgery for children with cleft conditions. The reduced price is paid on the night.",
+   "drive": {
+    "km": 16.3,
+    "minutes": 22
+   },
+   "transit": {
+    "minutes": 70,
+    "routes": "F2, E2"
+   }
+  },
+  {
+   "id": "2026-12-13-stjudes-christmascarolservice",
+   "added": "2026-12-06",
+   "title": "Christmas Carol Service",
+   "category": "carols",
+   "start": "2026-12-13T19:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "St Jude the Apostle Church",
+    "address": "Willington, Templeogue, Dublin 6W",
+    "lat": 53.29869,
+    "lon": -6.31944
+   },
+   "url": "http://www.stjudesparish.net/",
+   "notes": "St Jude the Apostle parish carol service."
   }
  ]
 }
