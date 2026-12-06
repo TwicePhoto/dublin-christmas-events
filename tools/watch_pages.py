@@ -101,8 +101,11 @@ def pdf_text(data: bytes) -> str:
         f.write(data)
         f.flush()
         try:
-            return subprocess.run(["pdftotext", "-layout", f.name, "-"], capture_output=True,
-                                  text=True, timeout=60).stdout
+            # Normal reading order (columns one after another), joined into paragraphs.
+            raw = subprocess.run(["pdftotext", f.name, "-"], capture_output=True,
+                                 text=True, timeout=60).stdout
+            paras = [re.sub(r"\s*\n\s*", " ", p).strip() for p in re.split(r"\n\s*\n", raw)]
+            return "\n".join(p for p in paras if p)
         except Exception:
             return ""
 
