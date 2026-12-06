@@ -517,7 +517,7 @@
    },
    "url": "https://www.discoverireland.ie/dublin/jingle-all-the-way-nov-2026",
    "price": "€15–€30",
-   "notes": "Listing not found, check before going. Rathfarnham Concert Band Society with Ballyroan-area school choirs and Loreto Beaufort. Low availability.",
+   "notes": "Rathfarnham Concert Band Society with Ballyroan-area school choirs and Loreto Beaufort. Low availability.",
    "drive": {
     "km": 6.6,
     "minutes": 26
@@ -525,8 +525,7 @@
    "transit": {
     "minutes": 43,
     "routes": "15A"
-   },
-   "linkGone": "2026-12-06"
+   }
   },
   {
    "id": "2026-12-01-newman-choralscholarsachoralcel",
@@ -620,7 +619,7 @@
    },
    "url": "https://www.visitdublin.com/joyeux-noel-dec-2026",
    "price": "€6–€7.50",
-   "notes": "Listing not found, check before going. French film about the 1914 Christmas truce, with English subtitles.",
+   "notes": "French film about the 1914 Christmas truce, with English subtitles.",
    "drive": {
     "km": 15.3,
     "minutes": 41
@@ -628,8 +627,7 @@
    "transit": {
     "minutes": 87,
     "routes": "82, W4"
-   },
-   "linkGone": "2026-12-06"
+   }
   },
   {
    "id": "2026-12-02-mountanville-christmasbycandlelight",
