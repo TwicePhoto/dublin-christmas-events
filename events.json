@@ -5371,6 +5371,32 @@
    },
    "url": "http://www.stjudesparish.net/",
    "notes": "St Jude the Apostle parish carol service."
+  },
+  {
+   "id": "2026-12-17-stagnes-singforsimon",
+   "added": "2026-12-06",
+   "title": "Sing for Simon",
+   "category": "carols",
+   "start": "2026-12-17T19:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "St Agnes' Church",
+    "address": "St Agnes Road, Crumlin, Dublin 12, D12 KC99",
+    "lat": 53.31898,
+    "lon": -6.3153769
+   },
+   "url": "https://www.crumlinparish.ie/wp-content/uploads/2026/12/2026-12-06-Newsletter.pdf",
+   "price": "Free",
+   "free": true,
+   "notes": "St Agnes CCMA orchestras and Community Choir perform Christmas carols and holiday favourites. Donations to Dublin Simon at the door.",
+   "drive": {
+    "km": 1.7,
+    "minutes": 6
+   },
+   "transit": {
+    "minutes": 14,
+    "routes": "150"
+   }
   }
  ]
 }
