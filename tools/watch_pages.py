@@ -35,6 +35,9 @@ SITES = [
     ("St Thérèse, Mount Merrion", "https://www.mountmerrionparish.ie/"),
     ("Rathgar Festivals", "https://rathgarfestivals.wordpress.com/"),
     ("Knocklyon Concert Band", "https://www.knocklyonconcertband.ie/"),
+    ("Church of the Assumption, Walkinstown", "https://www.walkinstownparish.ie/"),
+    ("Christ Church Rathgar (Presbyterian)", "https://christchurchrathgar.org/"),
+    ("Rathgar Methodist Church", "https://rathgar.hubb.church/"),
 ]
 
 KEYWORDS = re.compile(
