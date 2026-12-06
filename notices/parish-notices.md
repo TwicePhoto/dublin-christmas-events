@@ -90,6 +90,11 @@ From https://knocklyonconcertband.ie/latest-news/
 - Upcoming: 2026 End of Year Concert
 - Copyright © 2026 Knocklyon Concert Band Society
 
+## Church of the Assumption, Walkinstown
+
+From https://www.walkinstownparish.ie/app/uploads/2025/03/February-Newsletter-2025.pdf
+- see the choirs of angels or a white dove come down from the ceiling and descend on me, but I had
+
 ## Sites checked
 - St Jude the Apostle, Templeogue (Willington): 9 notice lines from 4 pages
 - St Pius X, Templeogue: couldn't open (HTTPError)
@@ -102,3 +107,6 @@ From https://knocklyonconcertband.ie/latest-news/
 - St Thérèse, Mount Merrion: 4 notice lines from 5 pages
 - Rathgar Festivals: 1 notice lines from 3 pages
 - Knocklyon Concert Band: 18 notice lines from 4 pages
+- Church of the Assumption, Walkinstown: 1 notice lines from 10 pages
+- Christ Church Rathgar (Presbyterian): 0 notice lines from 2 pages
+- Rathgar Methodist Church: 0 notice lines from 4 pages
