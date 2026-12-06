@@ -619,7 +619,7 @@
    },
    "url": "https://www.visitdublin.com/joyeux-noel-dec-2026",
    "price": "€6–€7.50",
-   "notes": "French film about the 1914 Christmas truce, with English subtitles.",
+   "notes": "Listing not found, check before going. French film about the 1914 Christmas truce, with English subtitles.",
    "drive": {
     "km": 15.3,
     "minutes": 41
@@ -627,7 +627,8 @@
    "transit": {
     "minutes": 87,
     "routes": "82, W4"
-   }
+   },
+   "linkGone": "2026-12-06"
   },
   {
    "id": "2026-12-02-mountanville-christmasbycandlelight",
