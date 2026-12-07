@@ -1,4 +1,4 @@
-Updated: 2026-12-06
+Updated: 2026-12-07
 # Parish and local venue notices
 
 Christmas music notices copied each morning by the link checker from local sites that Claude's web reader can't open. Read by the Monday/Thursday update.
@@ -34,6 +34,14 @@ From https://www.kimmagemanorparish.org/_files/ugd/0aa13a_9a45a0a0e8a64522ab855d
 
 From https://www.crumlinparish.ie/wp-content/uploads/2026/12/2026-12-06-Newsletter.pdf
 - Sing for Simon in St. Agnes Church St. Agnes CCMA orchestras, and Community Choir will perform Christmas Carols, music and holiday favourites in St. Agnes Church on Thursday 17th December at 7.00pm. Admission is free. Donations to Dublin Simon at the door and at www.dubsimon.ie
+
+## Holy Spirit, Ballyroan
+
+From https://ballyroanparish.ie/
+- Ballyroan Parish invites you to our Carol Service which will be held in the Church of the Holy Spirit, Ballyroan, on Tuesday 8th December at 7.30pm. All welcome
+
+From https://ballyroanparish.ie/carol-service/
+- Ballyroan Parish invites you to our Carol Service which will be held in the Church of the Holy Spirit, Ballyroan, on Tuesday 8th December at 7.30pm.
 
 ## St Thérèse, Mount Merrion
 
@@ -87,8 +95,8 @@ From https://knocklyonconcertband.ie/latest-news/
 - St Joseph's, Terenure: 0 notice lines from 7 pages
 - Kimmage Manor Parish: 6 notice lines from 7 pages
 - Crumlin Parish (St Agnes): 1 notice lines from 4 pages
-- Holy Spirit, Ballyroan: 0 notice lines from 3 pages
-- Rathfarnham Parish: 0 notice lines from 7 pages
+- Holy Spirit, Ballyroan: 2 notice lines from 5 pages
+- Rathfarnham Parish: 0 notice lines from 1 pages
 - St Thérèse, Mount Merrion: 4 notice lines from 5 pages
 - Rathgar Festivals: 1 notice lines from 3 pages
 - Knocklyon Concert Band: 18 notice lines from 4 pages
