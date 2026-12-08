@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "home": {
   "label": "D6W ED98",
   "lat": 53.30608,
@@ -21,10 +21,9 @@
     "lat": 53.35307,
     "lon": -6.26217
    },
-   "url": "https://gatetheatre.ie/production/its-a-wonderful-life-by-mary-elliot-nelson-2026/",
-   "notes": "Listing not found, check before going. Stage play by Mary Elliot Nelson. Evenings 6:30pm, matinees 1pm. Low ticket availability.",
-   "price": "From €16.50",
-   "linkGone": "2026-12-03"
+   "url": "https://www.visitdublin.com/it-s-a-wonderful-life-gate-2026",
+   "notes": "Stage play by Mary Elliot Nelson. Evenings 6:30pm, matinees 1pm. Low ticket availability.",
+   "price": "From €16.50"
   },
   {
    "id": "2026-11-20-helix-thehelixpantoneverland",
@@ -5030,18 +5029,20 @@
    }
   },
   {
-   "id": "tbc-annunciation-rathfarnhamparishcarolse",
+   "id": "2026-12-20-annunciation-rathfarnhamparishcarolse",
    "added": "2026-11-05",
    "title": "Rathfarnham Parish Carol Service",
    "category": "carols",
+   "start": "2026-12-20T19:00",
+   "timeKnown": true,
    "venue": {
     "name": "Church of the Annunciation",
     "address": "Willbrook Road, Rathfarnham, Dublin 14, D14 E803",
     "lat": 53.2963938,
     "lon": -6.2846571
    },
-   "url": "https://rathfarnhamparish.ie/uncategorised/christmas-schedule-2024/",
-   "usual": "Usually a mid-December Sunday at 7pm, with the concert band and parish choirs.",
+   "url": "https://rathfarnhamparish.ie/events/%f0%9f%8e%84-christmas-new-year-calendar-2026-2027/",
+   "notes": "With Rathfarnham Concert Band, St Mary's Boys School and Loreto Girls School choirs, and the parish, gospel and folk choirs.",
    "drive": {
     "km": 3,
     "minutes": 13
@@ -5052,18 +5053,20 @@
    }
   },
   {
-   "id": "tbc-ballyroan-carolsbycandlelightbally",
+   "id": "2026-12-08-ballyroan-ballyroanparishcarolserv",
    "added": "2026-11-05",
-   "title": "Carols by Candlelight, Ballyroan",
+   "title": "Ballyroan Parish Carol Service",
    "category": "carols",
+   "start": "2026-12-08T19:30",
+   "timeKnown": true,
    "venue": {
     "name": "Church of the Holy Spirit",
     "address": "Ballyroan, Dublin 16",
     "lat": 53.29,
     "lon": -6.296
    },
-   "url": "https://rathfarnhamparish.ie/uncategorised/christmas-mass-schedules/",
-   "usual": "Usually a mid-December weeknight at 7pm.",
+   "url": "https://ballyroanparish.ie/carol-service/",
+   "notes": "Ballyroan parish carol service. All welcome.",
    "drive": {
     "km": 3.2,
     "minutes": 10
@@ -5396,6 +5399,38 @@
     "minutes": 14,
     "routes": "150"
    }
+  },
+  {
+   "id": "2026-12-11-maelruain-cappellachoircarolconcer",
+   "added": "2026-12-08",
+   "title": "Cappella Choir Carol Concert 2026",
+   "category": "carols",
+   "start": "2026-12-11T20:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "St Maelruain's Church, Tallaght",
+    "address": "Old Blessington Road, Tallaght Village, Dublin 24, D24 FY51",
+    "lat": 53.28926,
+    "lon": -6.3647
+   },
+   "url": "https://www.eventbrite.ie/e/cappella-choir-carol-concert-2026-tickets-2005489520141",
+   "notes": "Evening of classic carols by the Cappella Choir; ends about 9:30pm."
+  },
+  {
+   "id": "2026-12-10-raheny-amagicalmusicalchristmas",
+   "added": "2026-12-08",
+   "title": "A Magical Musical Christmas",
+   "category": "concert",
+   "start": "2026-12-10T19:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "Raheny Parish Church (Our Lady Mother of Divine Grace)",
+    "address": "Station Road, Raheny, Dublin 5",
+    "lat": 53.38069,
+    "lon": -6.17606
+   },
+   "url": "https://www.eventbrite.com/e/a-magical-musical-christmas-tickets-2005461479270",
+   "notes": "Dolce, Fir Dolce and girls from Scoil Áine sing seasonal songs and carols."
   }
  ]
 }
