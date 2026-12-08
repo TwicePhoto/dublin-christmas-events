@@ -1766,7 +1766,7 @@
    },
    "url": "https://www.nch.ie/all-events-listing/nsoi-christmas-lunchtime-dec26/",
    "price": "€25",
-   "notes": "Low availability.",
+   "notes": "Listing not found, check before going. Low availability.",
    "drive": {
     "km": 6.6,
     "minutes": 26
@@ -1774,7 +1774,8 @@
    "transit": {
     "minutes": 43,
     "routes": "15A"
-   }
+   },
+   "linkGone": "2026-12-08"
   },
   {
    "id": "2026-12-08-cccathedral-peatacarolservice",
@@ -4721,7 +4722,9 @@
    "transit": {
     "minutes": 43,
     "routes": "15A"
-   }
+   },
+   "linkGone": "2026-12-08",
+   "notes": "Listing not found, check before going."
   },
   {
    "id": "2026-12-21-peppercanister-yulefestchristmascarols",

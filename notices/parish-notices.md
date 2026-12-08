@@ -1,4 +1,4 @@
-Updated: 2026-12-07
+Updated: 2026-12-08
 # Parish and local venue notices
 
 Christmas music notices copied each morning by the link checker from local sites that Claude's web reader can't open. Read by the Monday/Thursday update.
@@ -42,6 +42,16 @@ From https://ballyroanparish.ie/
 
 From https://ballyroanparish.ie/carol-service/
 - Ballyroan Parish invites you to our Carol Service which will be held in the Church of the Holy Spirit, Ballyroan, on Tuesday 8th December at 7.30pm.
+
+## Rathfarnham Parish
+
+From https://rathfarnhamparish.ie/news-and-notices/
+- From our beautiful Carol Service and Christmas Blue Mass to our Christmas Eve and Christmas Day celebrations, there are many opportunities to come together in prayer, reflection and celebration.
+- 🎶 Sunday 20 December | 7.00pm Christmas Carol Service
+
+From https://rathfarnhamparish.ie/events/%f0%9f%8e%84-christmas-new-year-calendar-2026-2027/
+- From our beautiful Carol Service and Christmas Blue Mass to our Christmas Eve and Christmas Day celebrations, there are many opportunities to come together in prayer, reflection and celebration.
+- 🎶 Sunday 20 December | 7.00pm Christmas Carol Service
 
 ## St Thérèse, Mount Merrion
 
@@ -96,7 +106,7 @@ From https://knocklyonconcertband.ie/latest-news/
 - Kimmage Manor Parish: 6 notice lines from 7 pages
 - Crumlin Parish (St Agnes): 1 notice lines from 4 pages
 - Holy Spirit, Ballyroan: 2 notice lines from 5 pages
-- Rathfarnham Parish: 0 notice lines from 1 pages
+- Rathfarnham Parish: 4 notice lines from 7 pages
 - St Thérèse, Mount Merrion: 4 notice lines from 5 pages
 - Rathgar Festivals: 1 notice lines from 3 pages
 - Knocklyon Concert Band: 18 notice lines from 4 pages
