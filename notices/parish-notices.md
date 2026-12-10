@@ -1,4 +1,4 @@
-Updated: 2026-12-08
+Updated: 2026-12-10
 # Parish and local venue notices
 
 Christmas music notices copied each morning by the link checker from local sites that Claude's web reader can't open. Read by the Monday/Thursday update.
@@ -55,15 +55,8 @@ From https://rathfarnhamparish.ie/events/%f0%9f%8e%84-christmas-new-year-calenda
 
 ## St Thérèse, Mount Merrion
 
-From https://www.mountmerrionparish.ie/
-- I want to say a word of encouragement and support for all those who will raise money for charity during these Advent Days. Carol singing, sleep outs, soup runs, dips in the sea, miles run in parks and endless creative activities to raise money are all embraced in such...
-
 From https://www.mountmerrionparish.ie/news/
-- I want to say a word of encouragement and support for all those who will raise money for charity during these Advent Days. Carol singing, sleep outs, soup runs, dips in the sea, miles run in parks and endless creative activities to raise money are all embraced in such...
 - Last weekend a group of young singers from the Mount Merrion Family Mass Choir travelled to Cork to participate in the Choral Festival there. They were accompanied by adult leaders and some of the older teens. At the same time a group of 15 boys from Oatlands College...
-
-From https://www.mountmerrionparish.ie/summer-festival/
-- Carols by candlelight | Church of St Thérèse, Mount Merrion Parish
 
 ## Rathgar Festivals
 
@@ -107,7 +100,7 @@ From https://knocklyonconcertband.ie/latest-news/
 - Crumlin Parish (St Agnes): 1 notice lines from 4 pages
 - Holy Spirit, Ballyroan: 2 notice lines from 5 pages
 - Rathfarnham Parish: 4 notice lines from 7 pages
-- St Thérèse, Mount Merrion: 4 notice lines from 5 pages
+- St Thérèse, Mount Merrion: 1 notice lines from 5 pages
 - Rathgar Festivals: 1 notice lines from 3 pages
 - Knocklyon Concert Band: 18 notice lines from 4 pages
 - Church of the Assumption, Walkinstown: 0 notice lines from 10 pages
