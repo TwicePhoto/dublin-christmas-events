@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "home": {
   "label": "D6W ED98",
   "lat": 53.30608,
@@ -2742,7 +2742,8 @@
     "lon": -6.2974
    },
    "url": "https://www.eventbrite.ie/e/winter-light-embrace-the-light-and-joy-of-christmas-tickets-2004718427783",
-   "notes": "Festive concert including Hagenberg's Illuminare. Doors 7pm."
+   "notes": "Festive concert including Hagenberg's Illuminare. Doors 7pm.",
+   "price": "€20"
   },
   {
    "id": "2026-12-12-cherrytree-theritzbrotherschristmas",
@@ -3364,7 +3365,7 @@
    },
    "url": "https://www.visitdublin.com/cinema-andre-rieu-s-2026-christmas-concert-pavilion-dec-2026",
    "price": "€14–€16",
-   "notes": "Cinema screening of Rieu's Christmas concert; about 2¾ hours with an interval.",
+   "notes": "Sold out. Cinema screening of Rieu's Christmas concert; about 2¾ hours with an interval.",
    "drive": {
     "km": 19.5,
     "minutes": 44
@@ -3528,7 +3529,7 @@
    },
    "url": "https://www.paviliontheatre.ie/events/view/eimearquinn26",
    "price": "€30",
-   "notes": "With the Mamisa String Quartet.",
+   "notes": "Sold out. With the Mamisa String Quartet.",
    "drive": {
     "km": 19.5,
     "minutes": 44
@@ -4691,7 +4692,7 @@
     "lon": -6.3073
    },
    "url": "https://www.kimmagemanorparish.org/blank-9-5-1",
-   "notes": "Annual parish carol service.",
+   "notes": "Joint carol service for Kimmage Manor and Greenhills parishes. Free entry; hamper raffle on the night.",
    "drive": {
     "km": 1.1,
     "minutes": 3
@@ -4699,7 +4700,9 @@
    "transit": {
     "minutes": 12,
     "routes": "15A or F2"
-   }
+   },
+   "price": "Free",
+   "free": true
   },
   {
    "id": "2026-12-21-nch-nsoichristmaslunchtime",
@@ -4714,7 +4717,7 @@
     "lat": 53.3346479,
     "lon": -6.2587823
    },
-   "url": "https://www.nch.ie/all-events-listing/nsoi-christmas-lunchtime-dec26/",
+   "url": "https://www.visitdublin.com/nsoi-christmas-lunchtime-dec-2026",
    "price": "€25",
    "drive": {
     "km": 6.6,
@@ -4724,8 +4727,7 @@
     "minutes": 43,
     "routes": "15A"
    },
-   "linkGone": "2026-12-08",
-   "notes": "Listing not found, check before going."
+   "notes": "NSOI under Christopher Bell with soprano Eiméar Harper."
   },
   {
    "id": "2026-12-21-peppercanister-yulefestchristmascarols",
@@ -5122,7 +5124,8 @@
    "transit": {
     "minutes": 27,
     "routes": "15A"
-   }
+   },
+   "notes": "No 2026 date found."
   },
   {
    "id": "tbc-stcolumbas-knocklyonconcertbandchri",
@@ -5435,6 +5438,81 @@
    },
    "url": "https://www.eventbrite.com/e/a-magical-musical-christmas-tickets-2005461479270",
    "notes": "Dolce, Fir Dolce and girls from Scoil Áine sing seasonal songs and carols."
+  },
+  {
+   "id": "2026-12-13-balbriggan-iimschoralchristmasconce",
+   "added": "2026-12-10",
+   "title": "IIMS Choral Christmas Concert 2026",
+   "category": "concert",
+   "start": "2026-12-13T17:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "St Peter & Paul's Church",
+    "address": "Dublin Street, Balbriggan",
+    "lat": 53.6041597,
+    "lon": -6.184168
+   },
+   "url": "https://www.visitdublin.com/iims-choral-christmas-concert-2026-balbriggan",
+   "price": "€5–€18",
+   "notes": "Irish Institute of Music and Song choirs. Adults €18, students and OAPs €10, under-12s €5.",
+   "drive": {
+    "km": 47.6,
+    "minutes": 39
+   },
+   "transit": {
+    "minutes": 118,
+    "routes": "F2, 101"
+   }
+  },
+  {
+   "id": "2026-12-16-ballyroanlib-christmassongswithirishl",
+   "added": "2026-12-10",
+   "title": "Christmas Songs with Irish Language Choir As Béal a Chéile",
+   "category": "concert",
+   "start": "2026-12-16T18:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "Ballyroan Library",
+    "address": "Orchardstown Avenue, Rathfarnham, Dublin 14, D14 VY33",
+    "lat": 53.2906343,
+    "lon": -6.2993786
+   },
+   "url": "https://www.sdcc.ie/en/services/sport-and-recreation/libraries/library-services/newsletters/12-december-26-monthly-brochure.pdf",
+   "notes": "Musical Wednesdays: an evening of festive tunes as Gaeilge with local choir As Béal a Chéile. All welcome."
+  },
+  {
+   "id": "2026-12-16-blanchlib-dublingospelchoirchristm",
+   "added": "2026-12-10",
+   "title": "Dublin Gospel Choir – Christmas Extravaganza Concert",
+   "category": "concert",
+   "start": "2026-12-16T18:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "Blanchardstown Library",
+    "address": "The Civic Centre, Blanchardstown Centre, Dublin 15",
+    "lat": 53.3909019,
+    "lon": -6.3909262
+   },
+   "url": "https://explorefingal.ie/whats-on/dublin-gospel-choir-christmas-extravaganza-concert/",
+   "notes": "Family Christmas concert hosted by Europe Direct Blanchardstown Library. No booking required; all welcome."
+  },
+  {
+   "id": "2026-12-18-ccd-vladimirsviennesechristm",
+   "added": "2026-12-10",
+   "title": "Vladimir's Viennese Christmas – The Showtime Edition",
+   "category": "concert",
+   "start": "2026-12-18T19:30",
+   "timeKnown": false,
+   "endDate": "2026-12-19",
+   "venue": {
+    "name": "The Convention Centre Dublin",
+    "address": "Spencer Dock, North Wall Quay, Dublin 1",
+    "lat": 53.34786,
+    "lon": -6.23966
+   },
+   "url": "https://www.theccd.ie/event/vladimirs-family-christmas/",
+   "price": "From €44.20",
+   "notes": "Vladimir Jablokov with orchestra, choir and guest singers. Listed for 18–19 Dec; the Saturday show is a 3pm matinee (doors 2pm)."
   }
  ]
 }
