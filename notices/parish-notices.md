@@ -1,15 +1,13 @@
-Updated: 2026-12-10
+Updated: 2026-12-11
 # Parish and local venue notices
 
 Christmas music notices copied each morning by the link checker from local sites that Claude's web reader can't open. Read by the Monday/Thursday update.
 
 ## St Jude the Apostle, Templeogue (Willington)
 
-From http://www.stjudesparish.net/index_6L26.htm
-- Next Family Mass for the parishes of St Pius X and St Judes will take place next weekend December 12th in St Jude the Apostle's at the 5.30pm vigil Mass. A wonderful opportunity for families with young children to help prepare the children for Christmas and the of the Lord’s Nativity
-- Christmas Carol Service St Jude the Apostle's Sunday 13th December, Time 7.30pm
-- Kimmage Manor Parish Church, Hallelujah Christmas Concert Friday 11th December 7.30pm: An evening filled with your Festive Favourites. Proceeds to help pay to improve heating. Tickets €25, Parish Office or online
-- 2026 Carols by Candlelight: Charity concert 8 December 2026 at St. Thérèse Church, Mount Merrion at 7.30pm. Proceeds pay for surgery for Children with cleft condition. Admission is €10, with a reduced fee of €5 for 65s and over, which is only payable on the evening. Children under 16 free
+From http://www.stjudesparish.net/index_13L26.htm
+- St Jude the Apostle's Christmas Fair: Our Christmas Fair was a wonderful afternoon of community creativity and Christmas Festivities. A huge thank you to the organising committee who put in Months of work behind the scenes, to those who helped on the day, our stall holders, choirs and of course Santa Claus. Our Fair is a marvellous example of “Parish” at its best. Well done again to all who helped make it happen and again a HUGE THANK YOU to you all. Fr. Pat
+- CONFESSIONS will be available every Saturday after 5.30 Mass Next Family Mass for the parishes of St Pius X and St Judes will take place this weekend December 12th in St Jude the Apostle's at the 5.30pm vigil Mass. A wonderful opportunity for families with young children to help prepare the children for Christmas and the of the Lord’s Nativity
 - Tallaght Choral Society conducted by Lynsey Callaghan featuring Gail Evans pianist. WINTER LIGHT special festive music Sat 12th Dec 7.30pm Terenure College Chapel. Tickets €20 tcswinter.eventbrite.ie
 - Invitation for New Members: St Jude the Apostle's Choir Group are looking for new members. Choir looking for singers We are short of female voices. No previous experience required. If you are interested, please come along at 9.15am before Mass to practice with the choir. Amy or Louise are available after mass for more information
 
@@ -32,7 +30,7 @@ From https://www.kimmagemanorparish.org/_files/ugd/0aa13a_9a45a0a0e8a64522ab855d
 
 ## Crumlin Parish (St Agnes)
 
-From https://www.crumlinparish.ie/wp-content/uploads/2026/12/2026-12-06-Newsletter.pdf
+From https://www.crumlinparish.ie/wp-content/uploads/2026/12/2026-12-13-Newsletter.pdf
 - Sing for Simon in St. Agnes Church St. Agnes CCMA orchestras, and Community Choir will perform Christmas Carols, music and holiday favourites in St. Agnes Church on Thursday 17th December at 7.00pm. Admission is free. Donations to Dublin Simon at the door and at www.dubsimon.ie
 
 ## Holy Spirit, Ballyroan
@@ -92,7 +90,7 @@ From https://knocklyonconcertband.ie/latest-news/
 - Copyright © 2026 Knocklyon Concert Band Society
 
 ## Sites checked
-- St Jude the Apostle, Templeogue (Willington): 7 notice lines from 4 pages
+- St Jude the Apostle, Templeogue (Willington): 5 notice lines from 4 pages
 - St Pius X, Templeogue: couldn't open (HTTPError)
 - Holy Spirit, Greenhills: 0 notice lines from 3 pages
 - St Joseph's, Terenure: 0 notice lines from 7 pages

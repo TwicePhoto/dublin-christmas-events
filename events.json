@@ -2118,7 +2118,7 @@
    },
    "url": "https://www.nch.ie/all-events-listing/the-wonder-of-christmas-the-palestrina-choir-dec26/",
    "price": "€28–€35",
-   "notes": "With Dublin Brass; compère Mary Kennedy.",
+   "notes": "Listing not found, check before going. With Dublin Brass; compère Mary Kennedy.",
    "drive": {
     "km": 6.6,
     "minutes": 26
@@ -2126,7 +2126,8 @@
    "transit": {
     "minutes": 43,
     "routes": "15A"
-   }
+   },
+   "linkGone": "2026-12-11"
   },
   {
    "id": "2026-12-10-dundrumpc-christmasatdundrum",
@@ -2177,7 +2178,8 @@
     "routes": "15A"
    },
    "price": "€15–€25",
-   "notes": "Lunchtime concert in the NCH John Field Room."
+   "notes": "Listing not found, check before going. Lunchtime concert in the NCH John Field Room.",
+   "linkGone": "2026-12-11"
   },
   {
    "id": "2026-12-11-pavilion-thebookshelfwithryantubr",
