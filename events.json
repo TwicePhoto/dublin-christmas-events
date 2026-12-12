@@ -2196,7 +2196,7 @@
    },
    "url": "https://www.paviliontheatre.ie/events/view/bookshelf",
    "price": "€20–€35",
-   "notes": "Festive live podcast for ages 6+, with live drawing by Will Sliney. Family ticket €99.",
+   "notes": "Listing not found, check before going. Festive live podcast for ages 6+, with live drawing by Will Sliney. Family ticket €99.",
    "drive": {
     "km": 19.5,
     "minutes": 44
@@ -2204,7 +2204,8 @@
    "transit": {
     "minutes": 83,
     "routes": "15A, then DART"
-   }
+   },
+   "linkGone": "2026-12-12"
   },
   {
    "id": "2026-12-11-monkstownpc-storytimesongswithsantac",

@@ -1,4 +1,4 @@
-Updated: 2026-12-11
+Updated: 2026-12-12
 # Parish and local venue notices
 
 Christmas music notices copied each morning by the link checker from local sites that Claude's web reader can't open. Read by the Monday/Thursday update.
@@ -13,6 +13,9 @@ From http://www.stjudesparish.net/index_13L26.htm
 
 From http://www.stjudesparish.net/assets/FBsLetter_9E_2020.pdf
 - Greetings to all our parishioners - virtual and real. Keep up the good work, enjoy the good weather and tune into our masses 0930 Mon-Fri and Sunday 10 & 11.30 Also our Concert promises to be amazing, live at 4 pm this Sunday. PS - if you are watching other masses etc on the net and see something let me know I'm not proud I'll use other people good ideas. Fr. Brendan
+
+From http://www.stjudesparish.net/newsletters/13th_December_2026.pdf
+- Sunday morning Mass hymn numbers 8, 14, 5, 13, 4 Please use Advent Hymn Sheets available in church porch MASS INTENTIONS Saturday 12th December Maurice Ward (Rec Dec), Lydia Carolan Rec Dec), Pat Shaughnessy (Anniv), Baby Abagail Rose Hollingsworth (Anniv), Kevin Lindsay (1st Anniv), Daniel (Dan) Malone (2nd Anniv), Anon (Spec Int), Teresa Lawless (B/Day Wishes). Sunday 13th December Mary Collard O’Dea (Rec Dec), Breda Walsh (21st Anniv), Pauline Keogh (Anniv), Eileen Manzor Anniv),
 
 ## Kimmage Manor Parish
 
@@ -90,7 +93,7 @@ From https://knocklyonconcertband.ie/latest-news/
 - Copyright © 2026 Knocklyon Concert Band Society
 
 ## Sites checked
-- St Jude the Apostle, Templeogue (Willington): 5 notice lines from 4 pages
+- St Jude the Apostle, Templeogue (Willington): 6 notice lines from 4 pages
 - St Pius X, Templeogue: couldn't open (HTTPError)
 - Holy Spirit, Greenhills: 0 notice lines from 3 pages
 - St Joseph's, Terenure: 0 notice lines from 7 pages
