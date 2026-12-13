@@ -1,4 +1,4 @@
-Updated: 2026-12-12
+Updated: 2026-12-13
 # Parish and local venue notices
 
 Christmas music notices copied each morning by the link checker from local sites that Claude's web reader can't open. Read by the Monday/Thursday update.
@@ -16,6 +16,11 @@ From http://www.stjudesparish.net/assets/FBsLetter_9E_2020.pdf
 
 From http://www.stjudesparish.net/newsletters/13th_December_2026.pdf
 - Sunday morning Mass hymn numbers 8, 14, 5, 13, 4 Please use Advent Hymn Sheets available in church porch MASS INTENTIONS Saturday 12th December Maurice Ward (Rec Dec), Lydia Carolan Rec Dec), Pat Shaughnessy (Anniv), Baby Abagail Rose Hollingsworth (Anniv), Kevin Lindsay (1st Anniv), Daniel (Dan) Malone (2nd Anniv), Anon (Spec Int), Teresa Lawless (B/Day Wishes). Sunday 13th December Mary Collard O’Dea (Rec Dec), Breda Walsh (21st Anniv), Pauline Keogh (Anniv), Eileen Manzor Anniv),
+
+## St Pius X, Templeogue
+
+From https://stpiusx.ie/
+- Barbara McNaughton2026-12-07 21:24:052026-12-07 21:24:05Annual Advent Carol Service
 
 ## Kimmage Manor Parish
 
@@ -43,16 +48,6 @@ From https://ballyroanparish.ie/
 
 From https://ballyroanparish.ie/carol-service/
 - Ballyroan Parish invites you to our Carol Service which will be held in the Church of the Holy Spirit, Ballyroan, on Tuesday 8th December at 7.30pm.
-
-## Rathfarnham Parish
-
-From https://rathfarnhamparish.ie/news-and-notices/
-- From our beautiful Carol Service and Christmas Blue Mass to our Christmas Eve and Christmas Day celebrations, there are many opportunities to come together in prayer, reflection and celebration.
-- 🎶 Sunday 20 December | 7.00pm Christmas Carol Service
-
-From https://rathfarnhamparish.ie/events/%f0%9f%8e%84-christmas-new-year-calendar-2026-2027/
-- From our beautiful Carol Service and Christmas Blue Mass to our Christmas Eve and Christmas Day celebrations, there are many opportunities to come together in prayer, reflection and celebration.
-- 🎶 Sunday 20 December | 7.00pm Christmas Carol Service
 
 ## St Thérèse, Mount Merrion
 
@@ -94,16 +89,16 @@ From https://knocklyonconcertband.ie/latest-news/
 
 ## Sites checked
 - St Jude the Apostle, Templeogue (Willington): 6 notice lines from 4 pages
-- St Pius X, Templeogue: couldn't open (HTTPError)
-- Holy Spirit, Greenhills: 0 notice lines from 3 pages
+- St Pius X, Templeogue: 1 notice lines from 4 pages
+- Holy Spirit, Greenhills: couldn't open (URLError)
 - St Joseph's, Terenure: 0 notice lines from 7 pages
 - Kimmage Manor Parish: 6 notice lines from 7 pages
 - Crumlin Parish (St Agnes): 1 notice lines from 4 pages
 - Holy Spirit, Ballyroan: 2 notice lines from 5 pages
-- Rathfarnham Parish: 4 notice lines from 7 pages
+- Rathfarnham Parish: 0 notice lines from 1 pages
 - St Thérèse, Mount Merrion: 1 notice lines from 5 pages
 - Rathgar Festivals: 1 notice lines from 3 pages
 - Knocklyon Concert Band: 18 notice lines from 4 pages
 - Church of the Assumption, Walkinstown: 0 notice lines from 10 pages
-- Christ Church Rathgar (Presbyterian): 0 notice lines from 2 pages
+- Christ Church Rathgar (Presbyterian): couldn't open (URLError)
 - Rathgar Methodist Church: 0 notice lines from 4 pages
