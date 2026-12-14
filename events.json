@@ -566,7 +566,7 @@
    },
    "url": "https://www.paviliontheatre.ie/events/view/abba2026",
    "price": "€32",
-   "notes": "Sold out. Also Wed 2 Dec at 8pm; waitlist on the Pavilion website.",
+   "notes": "Listing not found, check before going. Sold out. Also Wed 2 Dec at 8pm; waitlist on the Pavilion website.",
    "drive": {
     "km": 19.5,
     "minutes": 44
@@ -574,7 +574,8 @@
    "transit": {
     "minutes": 83,
     "routes": "15A, then DART"
-   }
+   },
+   "linkGone": "2026-12-14"
   },
   {
    "id": "2026-12-02-civic-ticklesanddottiearefreez",
@@ -1954,7 +1955,7 @@
    },
    "url": "https://www.visitdublin.com/blanchardstown-brass-band-bicentenary-celebration-2026",
    "price": "Free",
-   "notes": "200th-anniversary concert with singer Jenny McCabe, including festive music. Booking essential.",
+   "notes": "Listing not found, check before going. 200th-anniversary concert with singer Jenny McCabe, including festive music. Booking essential.",
    "free": true,
    "drive": {
     "km": 15.3,
@@ -1963,7 +1964,8 @@
    "transit": {
     "minutes": 87,
     "routes": "82, W4"
-   }
+   },
+   "linkGone": "2026-12-14"
   },
   {
    "id": "2026-12-09-portobellohall-thegoodcraicchoirlivefor",
@@ -2005,7 +2007,8 @@
     "routes": "150"
    },
    "price": "€35",
-   "notes": "Second performance at 8:30pm."
+   "notes": "Listing not found, check before going. Second performance at 8:30pm.",
+   "linkGone": "2026-12-14"
   },
   {
    "id": "2026-12-10-sacredheartdonny-hallelujahchristmasdonny",
@@ -3185,7 +3188,7 @@
    },
    "url": "https://www.nch.ie/all-events-listing/joyce-didonato-kings-return/",
    "price": "€15–€75",
-   "notes": "Festive programme. Low availability.",
+   "notes": "Listing not found, check before going. Festive programme. Low availability.",
    "drive": {
     "km": 6.6,
     "minutes": 26
@@ -3193,7 +3196,8 @@
    "transit": {
     "minutes": 43,
     "routes": "15A"
-   }
+   },
+   "linkGone": "2026-12-14"
   },
   {
    "id": "2026-12-14-stpatricks-lunchtimecarolsseries",
