@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-14",
  "home": {
   "label": "D6W ED98",
   "lat": 53.30608,
@@ -514,9 +514,9 @@
     "lat": 53.3346479,
     "lon": -6.2587823
    },
-   "url": "https://www.discoverireland.ie/dublin/jingle-all-the-way-nov-2026",
+   "url": "https://www.visitdublin.com/jingle-all-the-way-nov-2026",
    "price": "€15–€30",
-   "notes": "Listing not found, check before going. Rathfarnham Concert Band Society with Ballyroan-area school choirs and Loreto Beaufort. Low availability.",
+   "notes": "Rathfarnham Concert Band Society with Ballyroan-area school choirs and Loreto Beaufort. Low availability.",
    "drive": {
     "km": 6.6,
     "minutes": 26
@@ -524,8 +524,7 @@
    "transit": {
     "minutes": 43,
     "routes": "15A"
-   },
-   "linkGone": "2026-12-10"
+   }
   },
   {
    "id": "2026-12-01-newman-choralscholarsachoralcel",
@@ -567,7 +566,7 @@
    },
    "url": "https://www.paviliontheatre.ie/events/view/abba2026",
    "price": "€32",
-   "notes": "Listing not found, check before going. Sold out. Also Wed 2 Dec at 8pm; waitlist on the Pavilion website.",
+   "notes": "Sold out. Also Wed 2 Dec at 8pm; waitlist on the Pavilion website.",
    "drive": {
     "km": 19.5,
     "minutes": 44
@@ -575,8 +574,7 @@
    "transit": {
     "minutes": 83,
     "routes": "15A, then DART"
-   },
-   "linkGone": "2026-12-03"
+   }
   },
   {
    "id": "2026-12-02-civic-ticklesanddottiearefreez",
@@ -1956,7 +1954,7 @@
    },
    "url": "https://www.visitdublin.com/blanchardstown-brass-band-bicentenary-celebration-2026",
    "price": "Free",
-   "notes": "Listing not found, check before going. 200th-anniversary concert with singer Jenny McCabe, including festive music. Booking essential.",
+   "notes": "200th-anniversary concert with singer Jenny McCabe, including festive music. Booking essential.",
    "free": true,
    "drive": {
     "km": 15.3,
@@ -1965,8 +1963,7 @@
    "transit": {
     "minutes": 87,
     "routes": "82, W4"
-   },
-   "linkGone": "2026-12-10"
+   }
   },
   {
    "id": "2026-12-09-portobellohall-thegoodcraicchoirlivefor",
@@ -2194,9 +2191,9 @@
     "lat": 53.2936,
     "lon": -6.1357
    },
-   "url": "https://www.paviliontheatre.ie/events/view/bookshelf",
+   "url": "https://www.visitdublin.com/the-bookshelf-with-ryan-tubridy-pavilion-dec-2026",
    "price": "€20–€35",
-   "notes": "Listing not found, check before going. Festive live podcast for ages 6+, with live drawing by Will Sliney. Family ticket €99.",
+   "notes": "Festive live podcast for ages 6+, with live drawing by Will Sliney. Family ticket €99.",
    "drive": {
     "km": 19.5,
     "minutes": 44
@@ -2204,8 +2201,7 @@
    "transit": {
     "minutes": 83,
     "routes": "15A, then DART"
-   },
-   "linkGone": "2026-12-12"
+   }
   },
   {
    "id": "2026-12-11-monkstownpc-storytimesongswithsantac",
@@ -5520,6 +5516,74 @@
    "url": "https://www.theccd.ie/event/vladimirs-family-christmas/",
    "price": "From €44.20",
    "notes": "Vladimir Jablokov with orchestra, choir and guest singers. Listed for 18–19 Dec; the Saturday show is a 3pm matinee (doors 2pm)."
+  },
+  {
+   "id": "2026-12-20-mountargus-carolserviceatmountargus",
+   "added": "2026-12-14",
+   "title": "Carol Service at Mount Argus",
+   "category": "carols",
+   "start": "2026-12-20T18:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "Mount Argus Church (St Paul of the Cross)",
+    "address": "101 Kimmage Road Lower, Harold's Cross, Dublin 6W, D6W H677",
+    "lat": 53.32189,
+    "lon": -6.287848
+   },
+   "url": "https://oazis.app/en/event/carol-service-dublin-6w",
+   "price": "Free",
+   "free": true,
+   "notes": "Open carol service: hear and sing along to festive favourites. Booking via Eventbrite."
+  },
+  {
+   "id": "2026-12-16-castletymonlib-tradandtuneswithmickco",
+   "added": "2026-12-14",
+   "title": "Trad and Tunes with Mick & Co",
+   "category": "concert",
+   "start": "2026-12-16T18:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "Castletymon Library",
+    "address": "Castletymon Road, Tallaght, Dublin 24, D24 EC1X",
+    "lat": 53.294019,
+    "lon": -6.342605
+   },
+   "url": "https://www.sdcc.ie/en/services/sport-and-recreation/libraries/library-services/newsletters/castletymon-library-december-2026-events-brochure.pdf",
+   "notes": "Christmas music session: bring an instrument and play a Christmas song, or just come and listen. No booking, all welcome."
+  },
+  {
+   "id": "2026-12-22-ballyroanlib-songsforawinterseveningw",
+   "added": "2026-12-14",
+   "title": "Songs for a Winter's Evening with Niamh Keane",
+   "category": "concert",
+   "start": "2026-12-22T18:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "Ballyroan Library",
+    "address": "Orchardstown Avenue, Rathfarnham, Dublin 14, D14 VY33",
+    "lat": 53.2906343,
+    "lon": -6.2993786
+   },
+   "url": "https://www.sdcc.ie/en/services/sport-and-recreation/libraries/library-services/newsletters/12-december-26-monthly-brochure.pdf",
+   "notes": "Accompanied by Ailbhe Kehoe: vocals, guitar, piano, violin and flute; the library's musical finale for 2026. All welcome."
+  },
+  {
+   "id": "2026-12-17-sugarclub-unahealylukethomas4thann",
+   "added": "2026-12-14",
+   "title": "Una Healy & Luke Thomas 4th Annual Christmas Show",
+   "category": "concert",
+   "start": "2026-12-17T19:30",
+   "timeKnown": true,
+   "endDate": "2026-12-18",
+   "venue": {
+    "name": "The Sugar Club",
+    "address": "8 Leeson Street Lower, Dublin 2",
+    "lat": 53.3355141,
+    "lon": -6.2566306
+   },
+   "url": "https://www.visitdublin.com/una-healy-luke-thomas-4th-annual-christmas-show-dec-2026",
+   "price": "€32",
+   "notes": "Also Fri 18 Dec at 7:30pm."
   }
  ]
 }
