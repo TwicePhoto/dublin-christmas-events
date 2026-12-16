@@ -2007,8 +2007,7 @@
     "routes": "150"
    },
    "price": "€35",
-   "notes": "Listing not found, check before going. Second performance at 8:30pm.",
-   "linkGone": "2026-12-14"
+   "notes": "Second performance at 8:30pm."
   },
   {
    "id": "2026-12-10-sacredheartdonny-hallelujahchristmasdonny",
@@ -3248,7 +3247,8 @@
     "routes": "15A"
    },
    "price": "€32–€52",
-   "notes": "Dublin Concert Orchestra and New Dublin Voices. The 8pm show is sold out; the 3pm show has low availability."
+   "notes": "Listing not found, check before going. Dublin Concert Orchestra and New Dublin Voices. The 8pm show is sold out; the 3pm show has low availability.",
+   "linkGone": "2026-12-16"
   },
   {
    "id": "2026-12-14-holyname-the12daysofchristmasafes",
