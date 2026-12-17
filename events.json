@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-17",
  "home": {
   "label": "D6W ED98",
   "lat": 53.30608,
@@ -4847,8 +4847,8 @@
     "minutes": 33,
     "routes": "15A, F3"
    },
-   "notes": "West End singers with a live band. Doors 7:30pm.",
-   "price": "€35–€50"
+   "notes": "West End singers with a live band. Doors 7:30pm. Plus €4.50 booking fee per ticket.",
+   "price": "€45–€60"
   },
   {
    "id": "2026-12-21-nch-thegreatchristmasconcert",
@@ -4922,7 +4922,7 @@
     "routes": "15A"
    },
    "price": "€15–€35",
-   "notes": "With the NSOI under Christopher Bell. Low availability."
+   "notes": "Sold out. With the NSOI under Christopher Bell."
   },
   {
    "id": "2026-12-22-ambassador-rapunzel",
@@ -5589,6 +5589,31 @@
    "url": "https://www.visitdublin.com/una-healy-luke-thomas-4th-annual-christmas-show-dec-2026",
    "price": "€32",
    "notes": "Also Fri 18 Dec at 7:30pm."
+  },
+  {
+   "id": "2026-12-18-riam-galachristmaswiththeculw",
+   "added": "2026-12-17",
+   "title": "Gala Christmas with the Culwick",
+   "category": "concert",
+   "start": "2026-12-18T19:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "Whyte Recital Hall, Royal Irish Academy of Music",
+    "address": "36–38 Westland Row, Dublin 2",
+    "lat": 53.3417,
+    "lon": -6.249
+   },
+   "url": "https://www.visitdublin.com/gala-christmas-with-the-culwick-dec-2026",
+   "price": "€30",
+   "notes": "Culwick Choral Society's Christmas concert.",
+   "drive": {
+    "km": 7.9,
+    "minutes": 32
+   },
+   "transit": {
+    "minutes": 51,
+    "routes": "15A"
+   }
   }
  ]
 }
