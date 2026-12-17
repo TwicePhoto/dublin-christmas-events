@@ -3373,7 +3373,7 @@
    },
    "url": "https://www.visitdublin.com/cinema-andre-rieu-s-2026-christmas-concert-pavilion-dec-2026",
    "price": "€14–€16",
-   "notes": "Sold out. Cinema screening of Rieu's Christmas concert; about 2¾ hours with an interval.",
+   "notes": "Listing not found, check before going. Sold out. Cinema screening of Rieu's Christmas concert; about 2¾ hours with an interval.",
    "drive": {
     "km": 19.5,
     "minutes": 44
@@ -3381,7 +3381,8 @@
    "transit": {
     "minutes": 83,
     "routes": "15A, then DART"
-   }
+   },
+   "linkGone": "2026-12-17"
   },
   {
    "id": "2026-12-15-allsaintsblackrock-4inabarchristmasconcert",
@@ -3520,7 +3521,9 @@
    "transit": {
     "minutes": 43,
     "routes": "15A"
-   }
+   },
+   "linkGone": "2026-12-17",
+   "notes": "Listing not found, check before going."
   },
   {
    "id": "2026-12-16-pavilion-eimearquinnsongsofwinter",
@@ -3537,7 +3540,7 @@
    },
    "url": "https://www.paviliontheatre.ie/events/view/eimearquinn26",
    "price": "€30",
-   "notes": "Sold out. With the Mamisa String Quartet.",
+   "notes": "Listing not found, check before going. Sold out. With the Mamisa String Quartet.",
    "drive": {
     "km": 19.5,
     "minutes": 44
@@ -3545,7 +3548,8 @@
    "transit": {
     "minutes": 83,
     "routes": "15A, then DART"
-   }
+   },
+   "linkGone": "2026-12-17"
   },
   {
    "id": "2026-12-16-standrewsmalahide-ocomeallyefingalmalahide",
