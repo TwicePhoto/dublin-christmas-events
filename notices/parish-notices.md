@@ -1,4 +1,4 @@
-Updated: 2026-12-14
+Updated: 2026-12-18
 # Parish and local venue notices
 
 Christmas music notices copied each morning by the link checker from local sites that Claude's web reader can't open. Read by the Monday/Thursday update.
@@ -33,8 +33,8 @@ From https://www.kimmagemanorparish.org/_files/ugd/0aa13a_9a45a0a0e8a64522ab855d
 
 ## Crumlin Parish (St Agnes)
 
-From https://www.crumlinparish.ie/wp-content/uploads/2026/12/2026-12-13-Newsletter.pdf
-- Sing for Simon in St. Agnes Church St. Agnes CCMA orchestras, and Community Choir will perform Christmas Carols, music and holiday favourites in St. Agnes Church on Thursday 17th December at 7.00pm. Admission is free. Donations to Dublin Simon at the door and at www.dubsimon.ie
+From https://www.crumlinparish.ie/wp-content/uploads/2026/12/2026-12-20-Newsletter.pdf
+- Thought for the Week “In switching on the light of the Nativity scene, we wish for the light of Christ to be in us. A Christmas without light is not Christmas” – Pope Francis
 
 ## Rathfarnham Parish
 

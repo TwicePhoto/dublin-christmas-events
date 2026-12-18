@@ -516,7 +516,7 @@
    },
    "url": "https://www.visitdublin.com/jingle-all-the-way-nov-2026",
    "price": "€15–€30",
-   "notes": "Rathfarnham Concert Band Society with Ballyroan-area school choirs and Loreto Beaufort. Low availability.",
+   "notes": "Listing not found, check before going. Rathfarnham Concert Band Society with Ballyroan-area school choirs and Loreto Beaufort. Low availability.",
    "drive": {
     "km": 6.6,
     "minutes": 26
@@ -524,7 +524,8 @@
    "transit": {
     "minutes": 43,
     "routes": "15A"
-   }
+   },
+   "linkGone": "2026-12-18"
   },
   {
    "id": "2026-12-01-newman-choralscholarsachoralcel",
@@ -3373,7 +3374,7 @@
    },
    "url": "https://www.visitdublin.com/cinema-andre-rieu-s-2026-christmas-concert-pavilion-dec-2026",
    "price": "€14–€16",
-   "notes": "Listing not found, check before going. Sold out. Cinema screening of Rieu's Christmas concert; about 2¾ hours with an interval.",
+   "notes": "Sold out. Cinema screening of Rieu's Christmas concert; about 2¾ hours with an interval.",
    "drive": {
     "km": 19.5,
     "minutes": 44
@@ -3381,8 +3382,7 @@
    "transit": {
     "minutes": 83,
     "routes": "15A, then DART"
-   },
-   "linkGone": "2026-12-17"
+   }
   },
   {
    "id": "2026-12-15-allsaintsblackrock-4inabarchristmasconcert",
@@ -3582,7 +3582,7 @@
    },
    "url": "https://www.nch.ie/all-events-listing/christmas-gala-with-claudia-boyle-dec26/",
    "price": "€15–€49",
-   "notes": "With the NSOI. Also at 7:30pm.",
+   "notes": "Listing not found, check before going. With the NSOI. Also at 7:30pm.",
    "drive": {
     "km": 6.6,
     "minutes": 26
@@ -3590,7 +3590,8 @@
    "transit": {
     "minutes": 43,
     "routes": "15A"
-   }
+   },
+   "linkGone": "2026-12-18"
   },
   {
    "id": "2026-12-17-hensteeth-christmashootenannywithl",
@@ -3671,7 +3672,7 @@
    },
    "url": "https://www.paviliontheatre.ie/events/view/nutcracker26",
    "price": "€14–€16",
-   "notes": "Cinema screening of the Royal Ballet's Nutcracker.",
+   "notes": "Listing not found, check before going. Cinema screening of the Royal Ballet's Nutcracker.",
    "drive": {
     "km": 19.5,
     "minutes": 44
@@ -3679,7 +3680,8 @@
    "transit": {
     "minutes": 83,
     "routes": "15A, then DART"
-   }
+   },
+   "linkGone": "2026-12-18"
   },
   {
    "id": "2026-12-17-maryimm-amagicaleveningofchristm",
