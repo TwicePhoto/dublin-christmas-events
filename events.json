@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "home": {
   "label": "D6W ED98",
   "lat": 53.30608,
@@ -565,9 +565,9 @@
     "lat": 53.2936,
     "lon": -6.1357
    },
-   "url": "https://www.paviliontheatre.ie/events/view/abba2026",
+   "url": "https://www.dublinguide.ie/events/abba-forever/",
    "price": "€32",
-   "notes": "Listing not found, check before going. Sold out. Also Wed 2 Dec at 8pm; waitlist on the Pavilion website.",
+   "notes": "Sold out. Also Wed 2 Dec at 8pm; waitlist on the Pavilion website.",
    "drive": {
     "km": 19.5,
     "minutes": 44
@@ -575,8 +575,7 @@
    "transit": {
     "minutes": 83,
     "routes": "15A, then DART"
-   },
-   "linkGone": "2026-12-14"
+   }
   },
   {
    "id": "2026-12-02-civic-ticklesanddottiearefreez",
@@ -1025,7 +1024,7 @@
     "lat": 53.2936,
     "lon": -6.1357
    },
-   "url": "https://www.paviliontheatre.ie/events/view/dgc27",
+   "url": "https://dublin.ie/whats-on/listings/dublin-gospel-choir/",
    "drive": {
     "km": 19.5,
     "minutes": 44
@@ -1035,8 +1034,7 @@
     "routes": "15A, then DART"
    },
    "price": "€27–€30",
-   "notes": "Listing not found, check before going. Sold out. Waitlist on the Pavilion website.",
-   "linkGone": "2026-12-05"
+   "notes": "Sold out. Waitlist on the Pavilion website."
   },
   {
    "id": "2026-12-04-lucan-themerriestofmusic",
@@ -2116,9 +2114,9 @@
     "lat": 53.3346479,
     "lon": -6.2587823
    },
-   "url": "https://www.nch.ie/all-events-listing/the-wonder-of-christmas-the-palestrina-choir-dec26/",
+   "url": "https://www.visitdublin.com/the-wonder-of-christmas-the-palestrina-choir-dec-2026",
    "price": "€28–€35",
-   "notes": "Listing not found, check before going. With Dublin Brass; compère Mary Kennedy.",
+   "notes": "With Dublin Brass; compère Mary Kennedy.",
    "drive": {
     "km": 6.6,
     "minutes": 26
@@ -2126,8 +2124,7 @@
    "transit": {
     "minutes": 43,
     "routes": "15A"
-   },
-   "linkGone": "2026-12-11"
+   }
   },
   {
    "id": "2026-12-10-dundrumpc-christmasatdundrum",
@@ -3238,7 +3235,7 @@
     "lat": 53.3346479,
     "lon": -6.2587823
    },
-   "url": "https://www.nch.ie/all-events-listing/christmas-at-the-movies-dec26/",
+   "url": "https://www.visitdublin.com/christmas-at-the-movies-dec-2026",
    "drive": {
     "km": 6.6,
     "minutes": 26
@@ -3248,8 +3245,7 @@
     "routes": "15A"
    },
    "price": "€32–€52",
-   "notes": "Listing not found, check before going. Dublin Concert Orchestra and New Dublin Voices. The 8pm show is sold out; the 3pm show has low availability.",
-   "linkGone": "2026-12-16"
+   "notes": "Dublin Concert Orchestra and New Dublin Voices. The 8pm show is sold out; the 3pm show has low availability."
   },
   {
    "id": "2026-12-14-holyname-the12daysofchristmasafes",
@@ -3346,7 +3342,7 @@
     "lat": 53.3346479,
     "lon": -6.2587823
    },
-   "url": "https://www.nch.ie/all-events-listing/candlelit-carols-dec26/",
+   "url": "https://www.dublinguide.ie/events/candlelit-carols/",
    "drive": {
     "km": 6.6,
     "minutes": 26
@@ -3356,8 +3352,7 @@
     "routes": "15A"
    },
    "price": "€32–€52",
-   "notes": "Listing not found, check before going. Sold out. Both the 3pm and 8pm shows are sold out.",
-   "linkGone": "2026-12-16"
+   "notes": "Sold out. Both the 3pm and 8pm shows are sold out."
   },
   {
    "id": "2026-12-15-pavilion-cinemaandrrieus2026chris",
@@ -3512,7 +3507,7 @@
     "lat": 53.3346479,
     "lon": -6.2587823
    },
-   "url": "https://www.nch.ie/all-events-listing/the-goethe-choir-christmas-special-dec26/",
+   "url": "https://www.visitdublin.com/goethe-choir-christmas-special-2026-nch",
    "price": "€15–€35",
    "drive": {
     "km": 6.6,
@@ -3521,9 +3516,7 @@
    "transit": {
     "minutes": 43,
     "routes": "15A"
-   },
-   "linkGone": "2026-12-17",
-   "notes": "Listing not found, check before going."
+   }
   },
   {
    "id": "2026-12-16-pavilion-eimearquinnsongsofwinter",
@@ -4989,7 +4982,7 @@
    "url": "https://www.stpatrickscathedral.ie/event/the-snowman-2/",
    "price": "Free",
    "free": true,
-   "notes": "Narrated by Morgan Crowley with the Cathedral Choristers. Booking required; collection for LauraLynn.",
+   "notes": "Sold out. Narrated by Morgan Crowley with the Cathedral Choristers. Booking required; collection for LauraLynn.",
    "drive": {
     "km": 6.4,
     "minutes": 23
@@ -5021,7 +5014,7 @@
     "minutes": 33,
     "routes": "15A, F3"
    },
-   "notes": "Admission by ticket only."
+   "notes": "Sold out. Admission by ticket only."
   },
   {
    "id": "2026-12-28-nch-simplysinatrainthemoodfo",
@@ -5116,7 +5109,8 @@
    "transit": {
     "minutes": 22,
     "routes": "15A"
-   }
+   },
+   "notes": "No 2026 date found."
   },
   {
    "id": "tbc-zion-adventcarolservicezionch",
@@ -5184,7 +5178,8 @@
    "transit": {
     "minutes": 50,
     "routes": "15A, 16"
-   }
+   },
+   "notes": "No 2026 date found."
   },
   {
    "id": "2026-12-21-sandford-goodpeopleallthischristm",
@@ -5620,6 +5615,58 @@
     "minutes": 51,
     "routes": "15A"
    }
+  },
+  {
+   "id": "2026-12-14-viking-achristmascarol",
+   "added": "2026-12-21",
+   "title": "A Christmas Carol",
+   "category": "show",
+   "start": "2026-12-14T20:00",
+   "timeKnown": true,
+   "endDate": "2026-12-23",
+   "venue": {
+    "name": "Viking Theatre",
+    "address": "Connolly's The Sheds, 198 Clontarf Road, Clontarf, Dublin 3",
+    "lat": 53.3591096,
+    "lon": -6.1956987
+   },
+   "url": "https://www.takeyourseats.ie/readme/a-christmas-carol-viking-theatre-dublin-december-2026",
+   "price": "€20",
+   "notes": "Dickens's tale with Victorian songs and carols, ages 10+. Nightly at 8pm (doors 7:45pm); plus €1.50 booking fee."
+  },
+  {
+   "id": "2026-12-10-millbank-cinderellamillbanktheatr",
+   "added": "2026-12-21",
+   "title": "Cinderella: Millbank Theatre Panto",
+   "category": "family",
+   "start": "2026-12-10T19:00",
+   "timeKnown": true,
+   "endDate": "2026-12-30",
+   "venue": {
+    "name": "Millbank Theatre",
+    "address": "Chapel Green, Rush, Co. Dublin, K56 W942",
+    "lat": 53.5218744,
+    "lon": -6.1029752
+   },
+   "url": "https://dublin.ie/whats-on/listings/millbank-theatre-panto-cinderella/",
+   "price": "From €20",
+   "notes": "Community panto. Remaining shows 28–30 Dec at 2:30pm and 7pm; the 29 Dec matinee is sold out."
+  },
+  {
+   "id": "2026-12-22-grandsocial-thesimpshootenanny5anadu",
+   "added": "2026-12-21",
+   "title": "The Simps Hootenanny 5: An Adult Christmas Pantomime",
+   "category": "show",
+   "start": "2026-12-22T19:30",
+   "timeKnown": true,
+   "venue": {
+    "name": "The Grand Social",
+    "address": "35 Liffey Street Lower, Dublin 1, D01 C3N0",
+    "lat": 53.3469006,
+    "lon": -6.2634588
+   },
+   "url": "https://www.thegrandsocial.ie/events/the-simps-hootenanny-5-an-adult-christmas-pantomime",
+   "notes": "Strictly over-18s. Adult panto with a live band, then a DJ afterparty until late."
   }
  ]
 }
