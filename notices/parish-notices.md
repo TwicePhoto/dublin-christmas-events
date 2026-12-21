@@ -1,21 +1,16 @@
-Updated: 2026-12-18
+Updated: 2026-12-21
 # Parish and local venue notices
 
 Christmas music notices copied each morning by the link checker from local sites that Claude's web reader can't open. Read by the Monday/Thursday update.
 
 ## St Jude the Apostle, Templeogue (Willington)
 
-From http://www.stjudesparish.net/index_13L26.htm
-- St Jude the Apostle's Christmas Fair: Our Christmas Fair was a wonderful afternoon of community creativity and Christmas Festivities. A huge thank you to the organising committee who put in Months of work behind the scenes, to those who helped on the day, our stall holders, choirs and of course Santa Claus. Our Fair is a marvellous example of “Parish” at its best. Well done again to all who helped make it happen and again a HUGE THANK YOU to you all. Fr. Pat
-- CONFESSIONS will be available every Saturday after 5.30 Mass Next Family Mass for the parishes of St Pius X and St Judes will take place this weekend December 12th in St Jude the Apostle's at the 5.30pm vigil Mass. A wonderful opportunity for families with young children to help prepare the children for Christmas and the of the Lord’s Nativity
-- Tallaght Choral Society conducted by Lynsey Callaghan featuring Gail Evans pianist. WINTER LIGHT special festive music Sat 12th Dec 7.30pm Terenure College Chapel. Tickets €20 tcswinter.eventbrite.ie
+From http://www.stjudesparish.net/index_20L26.htm
+- Solemnity of the Nativity of the Lord: Pope Leo will give his ‘Urbi et Orbi’ blessing from St Peter’s Basilica at 11am (Irish time) on Christmas Day. His message can be viewed on the Holy See website and will also be shown on RTE 1 television
 - Invitation for New Members: St Jude the Apostle's Choir Group are looking for new members. Choir looking for singers We are short of female voices. No previous experience required. If you are interested, please come along at 9.15am before Mass to practice with the choir. Amy or Louise are available after mass for more information
 
 From http://www.stjudesparish.net/assets/FBsLetter_9E_2020.pdf
 - Greetings to all our parishioners - virtual and real. Keep up the good work, enjoy the good weather and tune into our masses 0930 Mon-Fri and Sunday 10 & 11.30 Also our Concert promises to be amazing, live at 4 pm this Sunday. PS - if you are watching other masses etc on the net and see something let me know I'm not proud I'll use other people good ideas. Fr. Brendan
-
-From http://www.stjudesparish.net/newsletters/13th_December_2026.pdf
-- Sunday morning Mass hymn numbers 8, 14, 5, 13, 4 Please use Advent Hymn Sheets available in church porch MASS INTENTIONS Saturday 12th December Maurice Ward (Rec Dec), Lydia Carolan Rec Dec), Pat Shaughnessy (Anniv), Baby Abagail Rose Hollingsworth (Anniv), Kevin Lindsay (1st Anniv), Daniel (Dan) Malone (2nd Anniv), Anon (Spec Int), Teresa Lawless (B/Day Wishes). Sunday 13th December Mary Collard O’Dea (Rec Dec), Breda Walsh (21st Anniv), Pauline Keogh (Anniv), Eileen Manzor Anniv),
 
 ## Kimmage Manor Parish
 
@@ -85,7 +80,7 @@ From https://knocklyonconcertband.ie/latest-news/
 - Copyright © 2026 Knocklyon Concert Band Society
 
 ## Sites checked
-- St Jude the Apostle, Templeogue (Willington): 6 notice lines from 4 pages
+- St Jude the Apostle, Templeogue (Willington): 3 notice lines from 4 pages
 - St Pius X, Templeogue: couldn't open (HTTPError)
 - Holy Spirit, Greenhills: 0 notice lines from 3 pages
 - St Joseph's, Terenure: 0 notice lines from 7 pages
