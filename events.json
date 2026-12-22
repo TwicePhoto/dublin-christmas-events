@@ -4876,7 +4876,8 @@
     "routes": "15A"
    },
    "price": "€20–€40",
-   "notes": "Sold out. Lassus Scholars and Piccolo Lasso, with a singalong Hallelujah Chorus."
+   "notes": "Listing not found, check before going. Sold out. Lassus Scholars and Piccolo Lasso, with a singalong Hallelujah Chorus.",
+   "linkGone": "2026-12-22"
   },
   {
    "id": "2026-12-21-peppercanister-yuletidechristmascarols",
@@ -5467,7 +5468,7 @@
    },
    "url": "https://www.visitdublin.com/iims-choral-christmas-concert-2026-balbriggan",
    "price": "€5–€18",
-   "notes": "Listing not found, check before going. Irish Institute of Music and Song choirs. Adults €18, students and OAPs €10, under-12s €5.",
+   "notes": "Irish Institute of Music and Song choirs. Adults €18, students and OAPs €10, under-12s €5.",
    "drive": {
     "km": 47.6,
     "minutes": 39
@@ -5475,8 +5476,7 @@
    "transit": {
     "minutes": 118,
     "routes": "F2, 101"
-   },
-   "linkGone": "2026-12-21"
+   }
   },
   {
    "id": "2026-12-16-ballyroanlib-christmassongswithirishl",
@@ -5611,7 +5611,7 @@
    },
    "url": "https://www.visitdublin.com/gala-christmas-with-the-culwick-dec-2026",
    "price": "€30",
-   "notes": "Listing not found, check before going. Culwick Choral Society's Christmas concert.",
+   "notes": "Culwick Choral Society's Christmas concert.",
    "drive": {
     "km": 7.9,
     "minutes": 32
@@ -5619,8 +5619,7 @@
    "transit": {
     "minutes": 51,
     "routes": "15A"
-   },
-   "linkGone": "2026-12-21"
+   }
   },
   {
    "id": "2026-12-14-viking-achristmascarol",

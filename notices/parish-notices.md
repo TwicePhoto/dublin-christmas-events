@@ -1,4 +1,4 @@
-Updated: 2026-12-21
+Updated: 2026-12-22
 # Parish and local venue notices
 
 Christmas music notices copied each morning by the link checker from local sites that Claude's web reader can't open. Read by the Monday/Thursday update.
@@ -11,6 +11,12 @@ From http://www.stjudesparish.net/index_20L26.htm
 
 From http://www.stjudesparish.net/assets/FBsLetter_9E_2020.pdf
 - Greetings to all our parishioners - virtual and real. Keep up the good work, enjoy the good weather and tune into our masses 0930 Mon-Fri and Sunday 10 & 11.30 Also our Concert promises to be amazing, live at 4 pm this Sunday. PS - if you are watching other masses etc on the net and see something let me know I'm not proud I'll use other people good ideas. Fr. Brendan
+
+## Holy Spirit, Greenhills
+
+From https://www.holyspiritparishgreenhills.ie/wp-content/uploads/2026/12/Nl201226.pdf
+- Christmas Carol Service – Kimmage Manor Joint Carol service with the combined Greenhill’s Junior and Senior Choirs and Kimmage Manor Choir this evening, Sunday 20th December 2026 at 7pm. Refreshments to follow. All welcome. Hope to see you all there.
+- Christmas & Songs of Faith – St Bernadette’s Church, Crumlin Enjoy an uplifting evening of Christmas, gospel and Christian music with James Kilbane and John Flatley at St Bernadette’s Church, Clogher Road, Crumlin, Dublin 12, on Tuesday, 29th December at 6 pm (doors open at 5.30 pm). The concert is in support of the church’s refurbishment costs. Donation tickets €20, available from St Bernadette’s Parish Centre, concert organisers and local outlets. For details, call 01 4733109 or email clogherroadparish@gmail.com. People of all Christian traditions and the wider community are warmly welcome
 
 ## Kimmage Manor Parish
 
@@ -82,7 +88,7 @@ From https://knocklyonconcertband.ie/latest-news/
 ## Sites checked
 - St Jude the Apostle, Templeogue (Willington): 3 notice lines from 4 pages
 - St Pius X, Templeogue: couldn't open (HTTPError)
-- Holy Spirit, Greenhills: 0 notice lines from 3 pages
+- Holy Spirit, Greenhills: 2 notice lines from 3 pages
 - St Joseph's, Terenure: 0 notice lines from 7 pages
 - Kimmage Manor Parish: 6 notice lines from 7 pages
 - Crumlin Parish (St Agnes): 1 notice lines from 4 pages
