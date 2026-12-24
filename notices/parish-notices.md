@@ -1,16 +1,7 @@
-Updated: 2026-12-22
+Updated: 2026-12-24
 # Parish and local venue notices
 
 Christmas music notices copied each morning by the link checker from local sites that Claude's web reader can't open. Read by the Monday/Thursday update.
-
-## St Jude the Apostle, Templeogue (Willington)
-
-From http://www.stjudesparish.net/index_20L26.htm
-- Solemnity of the Nativity of the Lord: Pope Leo will give his ‘Urbi et Orbi’ blessing from St Peter’s Basilica at 11am (Irish time) on Christmas Day. His message can be viewed on the Holy See website and will also be shown on RTE 1 television
-- Invitation for New Members: St Jude the Apostle's Choir Group are looking for new members. Choir looking for singers We are short of female voices. No previous experience required. If you are interested, please come along at 9.15am before Mass to practice with the choir. Amy or Louise are available after mass for more information
-
-From http://www.stjudesparish.net/assets/FBsLetter_9E_2020.pdf
-- Greetings to all our parishioners - virtual and real. Keep up the good work, enjoy the good weather and tune into our masses 0930 Mon-Fri and Sunday 10 & 11.30 Also our Concert promises to be amazing, live at 4 pm this Sunday. PS - if you are watching other masses etc on the net and see something let me know I'm not proud I'll use other people good ideas. Fr. Brendan
 
 ## Holy Spirit, Greenhills
 
@@ -86,7 +77,7 @@ From https://knocklyonconcertband.ie/latest-news/
 - Copyright © 2026 Knocklyon Concert Band Society
 
 ## Sites checked
-- St Jude the Apostle, Templeogue (Willington): 3 notice lines from 4 pages
+- St Jude the Apostle, Templeogue (Willington): 0 notice lines from 1 pages
 - St Pius X, Templeogue: couldn't open (HTTPError)
 - Holy Spirit, Greenhills: 2 notice lines from 3 pages
 - St Joseph's, Terenure: 0 notice lines from 7 pages
@@ -94,7 +85,7 @@ From https://knocklyonconcertband.ie/latest-news/
 - Crumlin Parish (St Agnes): 1 notice lines from 4 pages
 - Holy Spirit, Ballyroan: 0 notice lines from 5 pages
 - Rathfarnham Parish: 4 notice lines from 7 pages
-- St Thérèse, Mount Merrion: 1 notice lines from 5 pages
+- St Thérèse, Mount Merrion: 1 notice lines from 7 pages
 - Rathgar Festivals: 1 notice lines from 3 pages
 - Knocklyon Concert Band: 18 notice lines from 4 pages
 - Church of the Assumption, Walkinstown: 0 notice lines from 10 pages
