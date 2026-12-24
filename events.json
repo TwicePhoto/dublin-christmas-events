@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-24",
  "home": {
   "label": "D6W ED98",
   "lat": 53.30608,
@@ -5095,6 +5095,23 @@
    }
   },
   {
+   "id": "2026-12-29-stbernadettes-christmassongsoffaith",
+   "added": "2026-12-24",
+   "title": "Christmas & Songs of Faith",
+   "category": "concert",
+   "start": "2026-12-29T18:00",
+   "timeKnown": true,
+   "venue": {
+    "name": "St Bernadette's Church",
+    "address": "Clogher Road, Crumlin, Dublin 12, D12 NX05",
+    "lat": 53.325346,
+    "lon": -6.295703
+   },
+   "url": "https://www.holyspiritparishgreenhills.ie/wp-content/uploads/2026/12/Nl201226.pdf",
+   "price": "€20",
+   "notes": "Christmas, gospel and Christian music with James Kilbane and John Flatley, in aid of the church's refurbishment. Doors 5:30pm; donation tickets from St Bernadette's Parish Centre (01 4733109)."
+  },
+  {
    "id": "tbc-ccrathgar-rathgarterenurefestivalo",
    "added": "2026-11-05",
    "title": "Rathgar & Terenure Festival of Christmas Carols",
@@ -5161,7 +5178,7 @@
     "minutes": 71,
     "routes": "15A, 74"
    },
-   "notes": "2026 concert announced; date and details are on the band's flyer."
+   "notes": "No 2026 date found. 2026 concert announced; date and details are on the band's flyer."
   },
   {
    "id": "tbc-marlay-ecumenicalcarolservicein",
